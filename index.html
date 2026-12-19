@@ -377,6 +377,64 @@
       font-size: 1.15rem;
     }
 
+    /* Dedicated Major Honors Section */
+    .honors-section {
+      padding: 2rem 0 3rem;
+    }
+
+    .honors-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .honor-card {
+      background: linear-gradient(160deg, rgba(255, 122, 0, 0.08) 0%, var(--bg-card) 65%);
+      border: 1px solid var(--border-active);
+      border-radius: 8px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.75);
+      transition: all 0.3s ease;
+    }
+
+    .honor-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.85), 0 0 22px var(--orange-glow);
+    }
+
+    .honor-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: #050505;
+      background: var(--orange-accent);
+      font-weight: 700;
+      padding: 0.3rem 0.75rem;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+      align-self: flex-start;
+    }
+
+    .honor-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      color: #ffffff;
+      line-height: 1.3;
+      margin-bottom: 0.85rem;
+    }
+
+    .honor-desc {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: #cbd5e1;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
     /* Featured Coverage Grid */
     .featured-grid {
       display: grid;
@@ -956,6 +1014,7 @@
         Robert <span>Vickery II</span> &bull; <small>Vickerian Creative Archives</small>
       </a>
       <ul class="nav-links">
+        <li><a href="#honors">Honors</a></li>
         <li><a href="#featured">Headlines</a></li>
         <li><a href="#writings">Featured Writings</a></li>
         <li><a href="#works">Folios</a></li>
@@ -983,9 +1042,56 @@
         <h1 class="hero-title">Words on the Wire.<br><span>Thoughts in the Dark.</span></h1>
         <p class="hero-sub">Where Southern Gothic, dread, and shadowed folklore collide with archival history, fables, and communal witness, curated under the Vickerian imprint by Robert Vickery II.</p>
         <div class="hero-actions">
-          <a href="#writings" class="btn btn-orange">Featured Writings</a>
+          <a href="#honors" class="btn btn-orange">Major Honors</a>
+          <a href="#writings" class="btn btn-outline">Featured Writings</a>
           <a href="#works" class="btn btn-outline">Creative Folios</a>
         </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Major Honors & National Recognition Section -->
+    <section class="container honors-section" id="honors">
+      <div class="section-head">
+        <h2>Major <span>Honors</span> &amp; National Recognition</h2>
+        <p>International Literary Awards &amp; National Higher Education Distinctions</p>
+      </div>
+
+      <div class="honors-grid">
+        <!-- 1. Second Place International Writing Cash Competition -->
+        <article class="honor-card">
+          <div>
+            <span class="honor-badge">2nd Place Winner &bull; Cash Prize</span>
+            <h3 class="honor-title">International Writing Competition &mdash; Halloween Week 2026 (Horror / Thriller)</h3>
+            <p class="honor-desc">Awarded <strong>Second Place</strong> in CommuterLit.com's international Halloween Week 2026 cash competition in the Horror/Thriller genre for <em>The Cut-Off at Exit 53</em>, placing in the top tier out of 55 international entries.</p>
+          </div>
+          <a href="https://commuterlit.com/?s=robert+vickery" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Read Award Feature on CommuterLit &rarr;
+          </a>
+        </article>
+
+        <!-- 2. PTK Recognizes Advisor Vickery & Alpha Epsilon Nu -->
+        <article class="honor-card">
+          <div>
+            <span class="honor-badge">National PTK Feature</span>
+            <h3 class="honor-title">PTK Recognizes Advisor Vickery &amp; Alpha Epsilon Nu for Plate It Forward</h3>
+            <p class="honor-desc">Phi Theta Kappa Honor Society's national publication spotlights Advisor Robert Vickery II and Bishop State's Alpha Epsilon Nu chapter for making history through the <em>Plate It Forward</em> food insecurity initiative.</p>
+          </div>
+          <a href="https://www.ptk.org/plate-it-forward-bishop-states-alpha-epsilon-nu-chapter-makes-history-as-a-bellwether-finalist/" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Read PTK National Feature &rarr;
+          </a>
+        </article>
+
+        <!-- 3. Top 10 Bellwether Award Finalist -->
+        <article class="honor-card">
+          <div>
+            <span class="honor-badge">Top 10 National Finalist</span>
+            <h3 class="honor-title">Bellwether Award Finalist for Plate It Forward</h3>
+            <p class="honor-desc">Bishop State Community College's innovative <em>Plate It Forward</em> campus pantry project earned selection as a <strong>Top 10 Bellwether Award Finalist</strong>, recognizing national excellence and institutional innovation in community college governance and student support.</p>
+          </div>
+          <a href="https://www.bishop.edu/news/bishop-state-named-top-10-bellwether-award-finalist-for-innovative-pantry-project" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Read Bishop State Announcement &rarr;
+          </a>
+        </article>
       </div>
     </section>
 
@@ -1004,12 +1110,12 @@
             <h3 class="feat-title">Halloween Writing Contest Finalist: Top 5 of 55 Submissions</h3>
             <p class="feat-desc">Robert Vickery II's psychological horror submission, <em>The Cut-Off at Exit 53</em>, was officially selected on October 22nd, 2026 as a Top 5 Finalist out of 55 international entries in the 2026 CommuterLit.com Halloween Contest. His work will be showcased across the literary platform from October 26th through October 31st.</p>
           </div>
-          <a href="https://commuterlit.com" target="_blank" rel="noopener noreferrer" class="feat-link">
+          <a href="https://commuterlit.com/?s=robert+vickery" target="_blank" rel="noopener noreferrer" class="feat-link">
             CommuterLit.com Showcase &rarr;
           </a>
         </article>
 
-        <!-- 2. Auburn University Partnership: Hunger Solutions Initiative -->
+        <!-- 2. Auburn University Partnership: Hunger Solutions Institute -->
         <article class="featured-card">
           <div>
             <span class="feat-tag">Institutional Alliance &bull; Auburn University</span>
@@ -1291,14 +1397,14 @@
               </td>
               <td>Halloween Horror / Thriller &bull; Southern Gothic Noir</td>
               <td>
-                <strong style="color: var(--orange-accent);">Top 5 Finalist (Top 5 of 55 Entries)</strong><br>
-                <em>CommuterLit Halloween Horror / Thriller Contest</em><br>
-                <small style="color: #cbd5e1;">Showcase feature scheduled October 26th &ndash; October 31st; 1st &amp; 2nd place winners announced Monday, October 26th.</small>
+                <strong style="color: var(--orange-accent);">2nd Place Winner &bull; Cash Prize</strong><br>
+                <em>CommuterLit Halloween Week 2026 Contest</em><br>
+                <small style="color: #cbd5e1;">Top 5 of 55 international entries; showcased October 26th &ndash; October 31st.</small>
               </td>
               <td>
                 <div class="table-actions">
                   <span class="card-link" onclick="openReader('cutoff')">Read Synopsis &rarr;</span>
-                  <a href="https://commuterlit.com" target="_blank" rel="noopener noreferrer" class="action-sublink">CommuterLit.com &nearr;</a>
+                  <a href="https://commuterlit.com/?s=robert+vickery" target="_blank" rel="noopener noreferrer" class="action-sublink">CommuterLit.com &nearr;</a>
                 </div>
               </td>
             </tr>
@@ -1423,10 +1529,11 @@
           <div class="card-body">
             <span class="card-genre">Halloween Horror / Thriller</span>
             <h3 class="card-title">The Cut-Off at Exit 53</h3>
-            <p class="card-meta">CommuterLit Halloween Contest Top 5 Selection &bull; Cash Prize Finalist</p>
+            <p class="card-meta">CommuterLit Halloween Contest 2nd Place Winner &bull; Cash Prize</p>
             <p class="card-desc">An immersive haunted house attraction in Mobile, Alabama—engineered around regional urban legends, town myths, and shadowed Gulf Coast folklore—derails into genuine psychological horror when the simulation refuses to let its guests leave.</p>
             <div class="card-action">
               <span class="card-link" onclick="openReader('cutoff')">Read Synopsis &rarr;</span>
+              <a href="https://commuterlit.com/?s=robert+vickery" target="_blank" rel="noopener noreferrer" class="card-link" style="font-size:0.75rem;">CommuterLit &nearr;</a>
             </div>
           </div>
         </article>
@@ -1652,7 +1759,7 @@
 
     // Excerpt Database
     const excerpts = {
-      cutoff: `<h4>The Cut-Off at Exit 53</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Selected by Editor Nancy K. Clark for the CommuterLit Halloween Horror / Thriller 2026 Contest (Top 5 Finalist &bull; Cash Prize Showcase). Scheduled for showcase feature October 26th &ndash; October 31st, 2026; 1st and 2nd place winners announced Monday, October 26th.</em></p><p><strong>Synopsis:</strong> Set against the shadowed backdrop of Mobile, Alabama, <em>The Cut-Off at Exit 53</em> tracks a high-concept immersive haunted attraction engineered inside an abandoned warehouse district. Designed around deep-seated Gulf Coast urban legends, town myths, and local folklore that native Mobilians whisper after midnight, the production derails when participants realize the staging is no longer simulated, the exits have sealed, and the presence moving through the walls was never part of the cast.</p><br><p>&ldquo;The wipers on the sedan had given up on clearing the glass twenty miles south of Evergreen. They merely dragged a greasy gray film of sleet back and forth across the windshield, turning the taillights of long-haul semis into bleeding smears of crimson...&rdquo;</p>`,
+      cutoff: `<h4>The Cut-Off at Exit 53</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>2nd Place Winner &bull; CommuterLit Halloween Week 2026 International Cash Competition (Horror / Thriller). Top 5 of 55 entries; showcased October 26th &ndash; October 31st, 2026. <a href="https://commuterlit.com/?s=robert+vickery" target="_blank" rel="noopener noreferrer" style="color:var(--orange-bright);">View on CommuterLit &nearr;</a></em></p><p><strong>Synopsis:</strong> Set against the shadowed backdrop of Mobile, Alabama, <em>The Cut-Off at Exit 53</em> tracks a high-concept immersive haunted attraction engineered inside an abandoned warehouse district. Designed around deep-seated Gulf Coast urban legends, town myths, and local folklore that native Mobilians whisper after midnight, the production derails when participants realize the staging is no longer simulated, the exits have sealed, and the presence moving through the walls was never part of the cast.</p><br><p>&ldquo;The wipers on the sedan had given up on clearing the glass twenty miles south of Evergreen. They merely dragged a greasy gray film of sleet back and forth across the windshield, turning the taillights of long-haul semis into bleeding smears of crimson...&rdquo;</p>`,
       gingy: `<h4>How Gingy Got Ginger-Snapped!</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Published Contest Entry for the FanStory "Poem for a Child" Competition &bull; <a href="https://www.fanstory.com/displaystory.jsp?id=1194687" target="_blank" rel="noopener noreferrer" style="color:var(--orange-bright);">View Live on FanStory &nearr;</a></em></p><p>The witch did not use standard baker’s molasses. She used blackstrap dregs boiled down in an iron washpot, and instead of ginger root, she ground up dried dandelion taproots and horse-radish cured in chimney soot.</p><br><p>When the oven latch gave way, there was no cheerful piping of icing or peppermint cheer. He stood on the cookie sheet smelling like bitter vinegar and wet coal, his currant eyes hardened into cold flint.</p>`,
       salt: `<h4>The Salt Line</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>FanStory "No Limits" Contest Entry &bull; <a href="https://www.fanstory.com/displaystory.jsp?id=1194788" target="_blank" rel="noopener noreferrer" style="color:var(--orange-bright);">View Live on FanStory &nearr;</a></em></p><p>Submitted to the "No Limits" competition to push formal constraints and experiment with literary craft, <em>The Salt Line</em> uses a stripped, observant voice to weave suspense, crime procedural, and coastal isolation into verse.</p><br><p>The line is not drawn where the foam breaks white across the sand spit. It is marked five paces inland, where the scrub pine refuses to grow and the dried salt forms a crust so brittle it whispers under boot leather.</p>`,
       ghostdust: `<h4>Five Stars for a Bucket Full of Ghost Dust</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Submitted to Winning Writers for the Wergle Flomp Humor Poetry Contest 2026&ndash;2027.</em></p><p><strong>Craft &amp; Context:</strong> An elegy disguised as an Amazon product review. Written after the heartbreaking loss of Vincent, a beloved 12-year-old bulldog whose stubbornness and snore could register on local seismographs. Rather than succumbing to pure sentimentality, the poem navigates profound grief through wry humor, absurdist consumer ratings, and the sheer indignity of trying to fit twelve years of companion chaos into a small brass urn.</p><br><p style="font-style: italic; color: #ff9933; line-height: 1.7;">&ldquo;Item arrived on time, though the package felt light,<br>For forty-five pounds of pure bull-headed spite...&rdquo;</p>`,
