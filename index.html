@@ -25,7 +25,7 @@
       --font-sans: 'Inter', sans-serif;
     }
 
-    * {
+- {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -375,64 +375,6 @@
       font-style: italic;
       color: var(--text-muted);
       font-size: 1.15rem;
-    }
-
-    /* Dedicated Major Honors Section */
-    .honors-section {
-      padding: 2rem 0 3rem;
-    }
-
-    .honors-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 1.75rem;
-    }
-
-    .honor-card {
-      background: linear-gradient(160deg, rgba(255, 122, 0, 0.08) 0%, var(--bg-card) 65%);
-      border: 1px solid var(--border-active);
-      border-radius: 8px;
-      padding: 2rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.75);
-      transition: all 0.3s ease;
-    }
-
-    .honor-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.85), 0 0 22px var(--orange-glow);
-    }
-
-    .honor-badge {
-      display: inline-block;
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      color: #050505;
-      background: var(--orange-accent);
-      font-weight: 700;
-      padding: 0.3rem 0.75rem;
-      border-radius: 4px;
-      margin-bottom: 1rem;
-      align-self: flex-start;
-    }
-
-    .honor-title {
-      font-family: var(--font-display);
-      font-size: 1.35rem;
-      color: #ffffff;
-      line-height: 1.3;
-      margin-bottom: 0.85rem;
-    }
-
-    .honor-desc {
-      font-family: var(--font-serif);
-      font-size: 1.15rem;
-      color: #cbd5e1;
-      line-height: 1.6;
-      margin-bottom: 1.5rem;
     }
 
     /* Featured Coverage Grid */
@@ -1014,7 +956,6 @@
         Robert <span>Vickery II</span> &bull; <small>Vickerian Creative Archives</small>
       </a>
       <ul class="nav-links">
-        <li><a href="#honors">Honors</a></li>
         <li><a href="#featured">Headlines</a></li>
         <li><a href="#writings">Featured Writings</a></li>
         <li><a href="#works">Folios</a></li>
@@ -1042,56 +983,9 @@
         <h1 class="hero-title">Words on the Wire.<br><span>Thoughts in the Dark.</span></h1>
         <p class="hero-sub">Where Southern Gothic, dread, and shadowed folklore collide with archival history, fables, and communal witness, curated under the Vickerian imprint by Robert Vickery II.</p>
         <div class="hero-actions">
-          <a href="#honors" class="btn btn-orange">Major Honors</a>
-          <a href="#writings" class="btn btn-outline">Featured Writings</a>
+          <a href="#writings" class="btn btn-orange">Featured Writings</a>
           <a href="#works" class="btn btn-outline">Creative Folios</a>
         </div>
-      </div>
-    </section>
-
-    <!-- Dedicated Major Honors & National Recognition Section -->
-    <section class="container honors-section" id="honors">
-      <div class="section-head">
-        <h2>Major <span>Honors</span> &amp; National Recognition</h2>
-        <p>International Literary Awards &amp; National Higher Education Distinctions</p>
-      </div>
-
-      <div class="honors-grid">
-        <!-- 1. Second Place International Writing Cash Competition -->
-        <article class="honor-card">
-          <div>
-            <span class="honor-badge">2nd Place Winner &bull; Cash Prize</span>
-            <h3 class="honor-title">International Writing Competition &mdash; Halloween Week 2026 (Horror / Thriller)</h3>
-            <p class="honor-desc">Awarded <strong>Second Place</strong> in CommuterLit.com's international Halloween Week 2026 cash competition in the Horror/Thriller genre for <em>The Cut-Off at Exit 53</em>, placing in the top tier out of 55 international entries.</p>
-          </div>
-          <a href="https://commuterlit.com/?s=robert+vickery" target="_blank" rel="noopener noreferrer" class="feat-link">
-            Read Award Feature on CommuterLit &rarr;
-          </a>
-        </article>
-
-        <!-- 2. PTK Recognizes Advisor Vickery & Alpha Epsilon Nu -->
-        <article class="honor-card">
-          <div>
-            <span class="honor-badge">National PTK Feature</span>
-            <h3 class="honor-title">PTK Recognizes Advisor Vickery &amp; Alpha Epsilon Nu for Plate It Forward</h3>
-            <p class="honor-desc">Phi Theta Kappa Honor Society's national publication spotlights Advisor Robert Vickery II and Bishop State's Alpha Epsilon Nu chapter for making history through the <em>Plate It Forward</em> food insecurity initiative.</p>
-          </div>
-          <a href="https://www.ptk.org/plate-it-forward-bishop-states-alpha-epsilon-nu-chapter-makes-history-as-a-bellwether-finalist/" target="_blank" rel="noopener noreferrer" class="feat-link">
-            Read PTK National Feature &rarr;
-          </a>
-        </article>
-
-        <!-- 3. Top 10 Bellwether Award Finalist -->
-        <article class="honor-card">
-          <div>
-            <span class="honor-badge">Top 10 National Finalist</span>
-            <h3 class="honor-title">Bellwether Award Finalist for Plate It Forward</h3>
-            <p class="honor-desc">Bishop State Community College's innovative <em>Plate It Forward</em> campus pantry project earned selection as a <strong>Top 10 Bellwether Award Finalist</strong>, recognizing national excellence and institutional innovation in community college governance and student support.</p>
-          </div>
-          <a href="https://www.bishop.edu/news/bishop-state-named-top-10-bellwether-award-finalist-for-innovative-pantry-project" target="_blank" rel="noopener noreferrer" class="feat-link">
-            Read Bishop State Announcement &rarr;
-          </a>
-        </article>
       </div>
     </section>
 
@@ -1110,12 +1004,12 @@
             <h3 class="feat-title">Halloween Writing Contest Finalist: Top 5 of 55 Submissions</h3>
             <p class="feat-desc">Robert Vickery II's psychological horror submission, <em>The Cut-Off at Exit 53</em>, was officially selected on October 22nd, 2026 as a Top 5 Finalist out of 55 international entries in the 2026 CommuterLit.com Halloween Contest. His work will be showcased across the literary platform from October 26th through October 31st.</p>
           </div>
-          <a href="https://commuterlit.com/?s=robert+vickery" target="_blank" rel="noopener noreferrer" class="feat-link">
+          <a href="https://commuterlit.com" target="_blank" rel="noopener noreferrer" class="feat-link">
             CommuterLit.com Showcase &rarr;
           </a>
         </article>
 
-        <!-- 2. Auburn University Partnership: Hunger Solutions Institute -->
+        <!-- 2. Auburn University Partnership: Hunger Solutions Initiative -->
         <article class="featured-card">
           <div>
             <span class="feat-tag">Institutional Alliance &bull; Auburn University</span>
@@ -1397,14 +1291,14 @@
               </td>
               <td>Halloween Horror / Thriller &bull; Southern Gothic Noir</td>
               <td>
-                <strong style="color: var(--orange-accent);">2nd Place Winner &bull; Cash Prize</strong><br>
-                <em>CommuterLit Halloween Week 2026 Contest</em><br>
-                <small style="color: #cbd5e1;">Top 5 of 55 international entries; showcased October 26th &ndash; October 31st.</small>
+                <strong style="color: var(--orange-accent);">Top 5 Finalist (Top 5 of 55 Entries)</strong><br>
+                <em>CommuterLit Halloween Horror / Thriller Contest</em><br>
+                <small style="color: #cbd5e1;">Showcase feature scheduled October 26th &ndash; October 31st; 1st &amp; 2nd place winners announced Monday, October 26th.</small>
               </td>
               <td>
                 <div class="table-actions">
                   <span class="card-link" onclick="openReader('cutoff')">Read Synopsis &rarr;</span>
-                  <a href="https://commuterlit.com/?s=robert+vickery" target="_blank" rel="noopener noreferrer" class="action-sublink">CommuterLit.com &nearr;</a>
+                  <a href="https://commuterlit.com" target="_blank" rel="noopener noreferrer" class="action-sublink">CommuterLit.com &nearr;</a>
                 </div>
               </td>
             </tr>
@@ -1529,11 +1423,10 @@
           <div class="card-body">
             <span class="card-genre">Halloween Horror / Thriller</span>
             <h3 class="card-title">The Cut-Off at Exit 53</h3>
-            <p class="card-meta">CommuterLit Halloween Contest 2nd Place Winner &bull; Cash Prize</p>
+            <p class="card-meta">CommuterLit Halloween Contest Top 5 Selection &bull; Cash Prize Finalist</p>
             <p class="card-desc">An immersive haunted house attraction in Mobile, Alabama—engineered around regional urban legends, town myths, and shadowed Gulf Coast folklore—derails into genuine psychological horror when the simulation refuses to let its guests leave.</p>
             <div class="card-action">
               <span class="card-link" onclick="openReader('cutoff')">Read Synopsis &rarr;</span>
-              <a href="https://commuterlit.com/?s=robert+vickery" target="_blank" rel="noopener noreferrer" class="card-link" style="font-size:0.75rem;">CommuterLit &nearr;</a>
             </div>
           </div>
         </article>
@@ -1759,7 +1652,1691 @@
 
     // Excerpt Database
     const excerpts = {
-      cutoff: `<h4>The Cut-Off at Exit 53</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>2nd Place Winner &bull; CommuterLit Halloween Week 2026 International Cash Competition (Horror / Thriller). Top 5 of 55 entries; showcased October 26th &ndash; October 31st, 2026. <a href="https://commuterlit.com/?s=robert+vickery" target="_blank" rel="noopener noreferrer" style="color:var(--orange-bright);">View on CommuterLit &nearr;</a></em></p><p><strong>Synopsis:</strong> Set against the shadowed backdrop of Mobile, Alabama, <em>The Cut-Off at Exit 53</em> tracks a high-concept immersive haunted attraction engineered inside an abandoned warehouse district. Designed around deep-seated Gulf Coast urban legends, town myths, and local folklore that native Mobilians whisper after midnight, the production derails when participants realize the staging is no longer simulated, the exits have sealed, and the presence moving through the walls was never part of the cast.</p><br><p>&ldquo;The wipers on the sedan had given up on clearing the glass twenty miles south of Evergreen. They merely dragged a greasy gray film of sleet back and forth across the windshield, turning the taillights of long-haul semis into bleeding smears of crimson...&rdquo;</p>`,
+      cutoff: `<h4>The Cut-Off at Exit 53</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Selected by Editor Nancy K. Clark for the CommuterLit Halloween Horror / Thriller 2026 Contest (Top 5 Finalist &bull; Cash Prize Showcase). Scheduled for showcase feature October 26th &ndash; October 31st, 2026; 1st and 2nd place winners announced Monday, October 26th.</em></p><p><strong>Synopsis:</strong> Set against the shadowed backdrop of Mobile, Alabama, <em>The Cut-Off at Exit 53</em> tracks a high-concept immersive haunted attraction engineered inside an abandoned warehouse district. Designed around deep-seated Gulf Coast urban legends, town myths, and local folklore that native Mobilians whisper after midnight, the production derails when participants realize the staging is no longer simulated, the exits have sealed, and the presence moving through the walls was never part of the cast.</p><br><p>&ldquo;The wipers on the sedan had given up on clearing the glass twenty miles south of Evergreen. They merely dragged a greasy gray film of sleet back and forth across the windshield, turning the taillights of long-haul semis into bleeding smears of crimson...&rdquo;</p>`,
+      gingy: `<h4>How Gingy Got Ginger-Snapped!</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Published Contest Entry for the FanStory "Poem for a Child" Competition &bull; <a href="https://www.fanstory.com/displaystory.jsp?id=1194687" target="_blank" rel="noopener noreferrer" style="color:var(--orange-bright);">View Live on FanStory &nearr;</a></em></p><p>The witch did not use standard baker’s molasses. She used blackstrap dregs boiled down in an iron washpot, and instead of ginger root, she ground up dried dandelion taproots and horse-radish cured in chimney soot.</p><br><p>When the oven latch gave way, there was no cheerful piping of icing or peppermint cheer. He stood on the cookie sheet smelling like bitter vinegar and wet coal, his currant eyes hardened into cold flint.</p>`,
+      salt: `<h4>The Salt Line</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>FanStory "No Limits" Contest Entry &bull; <a href="https://www.fanstory.com/displaystory.jsp?id=1194788" target="_blank" rel="noopener noreferrer" style="color:var(--orange-bright);">View Live on FanStory &nearr;</a></em></p><p>Submitted to the "No Limits" competition to push formal constraints and experiment with literary craft, <em>The Salt Line</em> uses a stripped, observant voice to weave suspense, crime procedural, and coastal isolation into verse.</p><br><p>The line is not drawn where the foam breaks white across the sand spit. It is marked five paces inland, where the scrub pine refuses to grow and the dried salt forms a crust so brittle it whispers under boot leather.</p>`,
+      ghostdust: `<h4>Five Stars for a Bucket Full of Ghost Dust</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Submitted to Winning Writers for the Wergle Flomp Humor Poetry Contest 2026&ndash;2027.</em></p><p><strong>Craft &amp; Context:</strong> An elegy disguised as an Amazon product review. Written after the heartbreaking loss of Vincent, a beloved 12-year-old bulldog whose stubbornness and snore could register on local seismographs. Rather than succumbing to pure sentimentality, the poem navigates profound grief through wry humor, absurdist consumer ratings, and the sheer indignity of trying to fit twelve years of companion chaos into a small brass urn.</p><br><p style="font-style: italic; color: #ff9933; line-height: 1.7;">&ldquo;Item arrived on time, though the package felt light,<br>For forty-five pounds of pure bull-headed spite...&rdquo;</p>`,
+      fij: `<h4>Statutory Shadows</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Submitted to the Fund for Investigative Journalism (FIJ) Seed Grant for Early Reporting (Winter 2027).</em></p><p><strong>Project Title:</strong> <em>Statutory Shadows: How Post-Reconstruction Southern Municipalities Weaponized Status Offenses to Criminalize Black Sacred Space, 1880–1925</em></p><br><p><strong>Abstract:</strong> Grounded in archival court dockets, municipal code books, and church assembly petitions across Gulf Coast towns, this investigative historical monograph reveals how vague vagrancy statutes, noise ordinances, and municipal curfews were systematically weaponized to penalize independent Black churches, praise houses, and sacred ritual grounds following the end of federal Reconstruction.</p>`,
+      wax: `<h4>The Wax and the Wire</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Southern Gothic Historical Prose &bull; Zoetrope: All-Story 2026 Short Fiction Competition Submission (Under Active Review).</em></p><p>A macabre retelling of a historical Florida love story gone awry, rendered through the choral, claustrophobic Southern Gothic aesthetic of William Faulkner’s <em>A Rose for Emily</em> and relocated to rural Alabama.</p><br><p>The recording needle gouged a single furrow into the revolving cylinder, throwing up a curl of dark beeswax like cedar shavings behind a block plane. In the parlor silence, the machine hummed with the mechanical pulse of early telegraph lines—retaining sound not as song, but as a permanent, fragile scar.</p>`,
+      song_smoking: `<h4>Hope Heaven has a Smoking Section</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Lyrics &amp; Melody by Robert Vickery II &bull; Country Song / Southern Roots &bull; <a href="https://www.youtube.com/watch?v=aVt-8Wa43_8&list=OLAK5uy_mu9DXUkD7Zlp7eYZMYD5Kimmn0uwM1VHY" target="_blank" rel="noopener noreferrer" style="color:var(--orange-bright);">Listen on YouTube &nearr;</a></em></p><p><strong>Theme &amp; Meaning:</strong> An unapologetic, gritty country anthem that explores redemption through the lens of human habit and honest imperfection. It takes the spotless reverence of pearly gates and golden streets and playfully wonders if there's still a gravel porch out back to light an ember—adding a little bit of hell to heaven without losing its soul.</p><br><p style="font-style: italic; color: #ff9933; line-height: 1.7;">&ldquo;If St. Peter stands guard by the golden gate door,<br>I hope he don’t mind what I leave on the floor.<br>Put a spark in the dark where the angels don't look,<br>And fold down the page in the good judgment book...&rdquo;</p><br><p style="font-size:0.85rem; color:var(--text-muted);">Listen to the full track and find complete verified lyrics via official streaming channels on YouTube.</p>`,
+      song_know: `<h4>How Will I Know</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Lyrics &amp; Melody by Robert Vickery II &bull; Acoustic Narrative &bull; <a href="https://www.youtube.com/watch?v=vHS-fGU4V7g&list=OLAK5uy_kTb9f0-n7RunrNXZSK-i_qcW7NdzdX6Hw" target="_blank" rel="noopener noreferrer" style="color:var(--orange-bright);">Listen on YouTube &nearr;</a></em></p><p><strong>Theme &amp; Meaning:</strong> A melodic narrative exploring first love, genuine vulnerability, and unshielded innocence. The song tracks the emotional hesitation and kinetic heartbeat of standing at the threshold of romance before deciding to jump in.</p><br><p style="font-style: italic; color: #ff9933; line-height: 1.7;">&ldquo;How will I know if the compass is right,<br>Or just a stray lantern that flickers at night?&rdquo;</p><br><p style="font-size:0.85rem; color:var(--text-muted);">Listen to the full track and find complete verified lyrics via official streaming channels on YouTube.</p>`,
+      song_fifty: `<h4>Fifty Percent</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Lyrics &amp; Melody by Robert Vickery II &bull; Cinematic Comedy &amp; Emotion &bull; <a href="https://www.youtube.com/watch?v=G5eARvW3waY&list=OLAK5uy_k31WMGiMxC1kU-a4D1sLbIz0Rmoe6vvJM" target="_blank" rel="noopener noreferrer" style="color:var(--orange-bright);">Listen on YouTube &nearr;</a></em></p><p><strong>Theme &amp; Meaning:</strong> Elevates a hilarious, memorable cinematic moment into an authentic song of real emotion, desire, and sudden decisive action. It captures the charm of taking an uneven gamble when the heart is split down the middle.</p><br><p style="font-style: italic; color: #ff9933; line-height: 1.7;">&ldquo;Give me fifty percent of an honest mistake,<br>Before the whole evening has nothing to break...&rdquo;</p><br><p style="font-size:0.85rem; color:var(--text-muted);">Listen to the full track and find complete verified lyrics via official streaming channels on YouTube.</p>`
+    };
+
+    function openReader(key) {
+      const modal = document.getElementById('reader-modal');
+      const textContainer = document.getElementById('modal-text');
+      const title = document.getElementById('modal-title');
+      
+      textContainer.innerHTML = excerpts[key] || '<p>Excerpt loading...</p>';
+      title.innerText = key.replace('song_', '').toUpperCase();
+      modal.classList.add('active');
+    }
+
+    function closeReaderModal() {
+      document.getElementById('reader-modal').classList.remove('active');
+    }
+
+    function closeReader(e) {
+      if (e.target.id === 'reader-modal') closeReaderModal();
+    }
+  </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robert Vickery II | Vickerian Creative Archives</title>
+  <meta name="description" content="Official creative portfolio of Robert Vickery II. American author, essayist, poet, lyricist, and tenured professor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #050505;
+      --bg-surface: #0d0e11;
+      --bg-card: #131418;
+      --border-subtle: rgba(255, 122, 0, 0.2);
+      --border-active: rgba(255, 122, 0, 0.6);
+      --text-main: #f1f5f9;
+      --text-muted: #9ca3af;
+      --orange-accent: #ff7a00;
+      --orange-glow: rgba(255, 122, 0, 0.35);
+      --orange-bright: #ff9933;
+      --font-display: 'Cinzel', serif;
+      --font-serif: 'Cormorant Garamond', serif;
+      --font-sans: 'Inter', sans-serif;
+    }
+
+- {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      overflow-x: hidden;
+      background-image: 
+        radial-gradient(circle at 15% 45%, rgba(255, 122, 0, 0.04) 0%, transparent 60%),
+        radial-gradient(circle at 85% 25%, rgba(20, 20, 20, 0.9) 0%, transparent 50%);
+    }
+
+    #ambient-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.25;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      background: rgba(5, 5, 5, 0.88);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.25rem 0;
+    }
+
+    .brand-logo {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      letter-spacing: 0.12em;
+      color: var(--text-main);
+      text-decoration: none;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand-logo span {
+      color: var(--orange-accent);
+    }
+
+    .brand-logo small {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: all 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--orange-accent);
+    }
+
+    /* Hero Section with Flickering Match */
+    .hero {
+      padding: 7rem 0 4rem;
+      text-align: center;
+      position: relative;
+      overflow: visible;
+    }
+
+    .match-container {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -58%);
+      width: 320px;
+      height: 380px;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.42;
+    }
+
+    .match-glow-aura {
+      position: absolute;
+      top: 25px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 260px;
+      height: 260px;
+      background: radial-gradient(circle, rgba(255, 122, 0, 0.45) 0%, rgba(255, 60, 0, 0.2) 45%, transparent 75%);
+      border-radius: 50%;
+      filter: blur(28px);
+      animation: auraPulse 1.8s infinite ease-in-out alternate;
+    }
+
+    .matchstick {
+      position: absolute;
+      bottom: 25px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 14px;
+      height: 200px;
+      background: linear-gradient(to right, #24160c, #4a2f1b 50%, #1f1208);
+      border-radius: 2px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+    }
+
+    .match-head {
+      position: absolute;
+      top: 155px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 22px;
+      height: 32px;
+      background: radial-gradient(circle at 40% 30%, #3a1105, #140704 70%);
+      border-radius: 50% 50% 40% 40%;
+      box-shadow: inset 0 -4px 6px rgba(255, 80, 0, 0.4);
+    }
+
+    .match-flame {
+      position: absolute;
+      top: 60px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 52px;
+      height: 110px;
+      background: radial-gradient(ellipse at bottom, rgba(255, 230, 110, 0.95) 0%, rgba(255, 122, 0, 0.85) 45%, rgba(210, 35, 0, 0.7) 75%, transparent 95%);
+      border-radius: 50% 50% 35% 35% / 60% 60% 40% 40%;
+      filter: blur(1.5px);
+      box-shadow: 0 0 35px rgba(255, 122, 0, 0.75), 0 0 65px rgba(255, 60, 0, 0.45);
+      animation: flameWaver 0.16s infinite alternate ease-in-out;
+      transform-origin: bottom center;
+    }
+
+    .match-flame-core {
+      position: absolute;
+      top: 105px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 22px;
+      height: 55px;
+      background: radial-gradient(ellipse at bottom, #ffffff 0%, #ffeaa7 50%, rgba(255, 170, 0, 0.9) 85%);
+      border-radius: 50% 50% 35% 35% / 65% 65% 35% 35%;
+      filter: blur(0.5px);
+      animation: coreFlicker 0.12s infinite alternate ease-in-out;
+      transform-origin: bottom center;
+    }
+
+    .match-flame-blue {
+      position: absolute;
+      top: 146px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 28px;
+      height: 18px;
+      background: radial-gradient(ellipse at center, rgba(64, 156, 255, 0.85) 0%, transparent 80%);
+      border-radius: 50%;
+      filter: blur(1px);
+    }
+
+    @keyframes flameWaver {
+      0% {
+        transform: translateX(-50%) scale(1) rotate(-1.5deg) skewX(-1.5deg);
+        border-radius: 50% 50% 35% 35% / 60% 60% 40% 40%;
+      }
+      25% {
+        transform: translateX(-51%) scaleY(1.07) scaleX(0.96) rotate(1.8deg) skewX(2deg);
+      }
+      50% {
+        transform: translateX(-49%) scaleY(0.95) scaleX(1.03) rotate(-2.2deg) skewX(-1deg);
+      }
+      75% {
+        transform: translateX(-50.5%) scaleY(1.04) scaleX(0.97) rotate(1deg) skewX(1.5deg);
+      }
+      100% {
+        transform: translateX(-49.5%) scale(1.02) rotate(-0.5deg) skewX(-0.5deg);
+      }
+    }
+
+    @keyframes coreFlicker {
+      0% {
+        transform: translateX(-50%) scale(1) rotate(-1deg);
+        opacity: 0.95;
+      }
+      50% {
+        transform: translateX(-51%) scaleY(1.08) scaleX(0.93) rotate(1.2deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateX(-49%) scaleY(0.94) scaleX(1.04) rotate(-1.4deg);
+        opacity: 0.9;
+      }
+    }
+
+    @keyframes auraPulse {
+      0% {
+        opacity: 0.65;
+        transform: translateX(-50%) scale(0.92);
+      }
+      100% {
+        opacity: 0.95;
+        transform: translateX(-50%) scale(1.12);
+      }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      padding: 0.5rem 1.4rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      color: var(--orange-accent);
+      margin-bottom: 1.5rem;
+      background: rgba(255, 122, 0, 0.08);
+      backdrop-filter: blur(4px);
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5.2vw, 4.4rem);
+      letter-spacing: 0.05em;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+      color: #ffffff;
+      text-shadow: 0 0 35px rgba(255, 122, 0, 0.25), 0 4px 15px rgba(0, 0, 0, 0.9);
+    }
+
+    .hero-title span {
+      color: var(--orange-accent);
+    }
+
+    .hero-sub {
+      font-family: var(--font-serif);
+      font-size: clamp(1.2rem, 2vw, 1.45rem);
+      font-style: italic;
+      color: var(--text-muted);
+      max-width: 820px;
+      margin: 0 auto 2.5rem;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 0.85rem 2rem;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .btn-orange {
+      background: var(--orange-accent);
+      color: #050505;
+      border: 1px solid var(--orange-accent);
+      box-shadow: 0 0 18px var(--orange-glow);
+    }
+
+    .btn-orange:hover {
+      background: var(--orange-bright);
+      box-shadow: 0 0 26px rgba(255, 122, 0, 0.55);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: rgba(5, 5, 5, 0.6);
+      color: var(--text-main);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(6px);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--orange-accent);
+      color: var(--orange-accent);
+      background: rgba(255, 122, 0, 0.08);
+      transform: translateY(-2px);
+    }
+
+    /* Section Headings */
+    .section-head {
+      text-align: center;
+      margin: 4.5rem 0 2.5rem;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-display);
+      font-size: 2.1rem;
+      letter-spacing: 0.1em;
+      color: #ffffff;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-head h2 span {
+      color: var(--orange-accent);
+    }
+
+    .section-head p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: var(--text-muted);
+      font-size: 1.15rem;
+    }
+
+    /* Featured Coverage Grid */
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.75rem;
+      margin-bottom: 4rem;
+    }
+
+    .featured-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.3s ease;
+    }
+
+    .featured-card:hover {
+      border-color: var(--orange-accent);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7), 0 0 15px var(--orange-glow);
+    }
+
+    .feat-tag {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--orange-accent);
+      margin-bottom: 0.6rem;
+      display: inline-block;
+    }
+
+    .feat-title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: #ffffff;
+      line-height: 1.35;
+      margin-bottom: 0.75rem;
+    }
+
+    .feat-desc {
+      font-size: 0.95rem;
+      color: #cbd5e1;
+      line-height: 1.55;
+      margin-bottom: 1.25rem;
+    }
+
+    .feat-link {
+      color: var(--orange-accent);
+      text-decoration: none;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .feat-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Featured Writings Showcase */
+    .writings-spotlight {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 3rem 2rem;
+      margin: 5rem 0;
+    }
+
+    .writings-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 2rem;
+    }
+
+    .writings-table th {
+      text-align: left;
+      padding: 1rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--orange-accent);
+      border-bottom: 1px solid var(--border-active);
+    }
+
+    .writings-table td {
+      padding: 1.25rem 1rem;
+      font-size: 0.95rem;
+      color: #cbd5e1;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      vertical-align: middle;
+    }
+
+    .writings-table tr:hover td {
+      background: rgba(255, 122, 0, 0.03);
+    }
+
+    .writing-title-link {
+      color: #ffffff;
+      font-family: var(--font-display);
+      text-decoration: none;
+      font-size: 1.1rem;
+      display: block;
+      transition: color 0.2s;
+    }
+
+    .writing-title-link:hover {
+      color: var(--orange-accent);
+    }
+
+    .table-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .action-sublink {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.75rem;
+      letter-spacing: 0.05em;
+      transition: color 0.2s;
+    }
+
+    .action-sublink:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* Works Filter & Grid */
+    .filter-wrapper {
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+      margin: 2rem 0 2.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      padding: 0.5rem 1.25rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      text-transform: uppercase;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--orange-accent);
+      color: #050505;
+      border-color: var(--orange-accent);
+      font-weight: 700;
+    }
+
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 2rem;
+      margin-bottom: 5rem;
+    }
+
+    .work-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .work-card:hover {
+      border-color: var(--orange-accent);
+      transform: translateY(-4px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 18px var(--orange-glow);
+    }
+
+    .card-body {
+      padding: 2rem;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-genre {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--orange-accent);
+      margin-bottom: 0.75rem;
+    }
+
+    .card-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+
+    .card-meta {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-style: italic;
+      margin-bottom: 1rem;
+    }
+
+    .card-desc {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: #d1d5db;
+      line-height: 1.5;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .card-action {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 1.25rem;
+    }
+
+    .card-link {
+      color: var(--orange-accent);
+      text-decoration: none;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .card-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Critiques & Reviews Section */
+    .critiques-section {
+      padding: 4.5rem 0 2rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .critiques-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.75rem;
+      margin-top: 2rem;
+    }
+
+    .critique-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 2rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    .critique-card:hover {
+      border-color: var(--border-active);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7), 0 0 16px var(--orange-glow);
+      transform: translateY(-2px);
+    }
+
+    .critique-quote-mark {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      line-height: 1;
+      color: var(--orange-accent);
+      opacity: 0.35;
+      margin-bottom: 0.25rem;
+    }
+
+    .critique-text {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-style: italic;
+      color: #e2e8f0;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .critique-author {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #ffffff;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 1rem;
+    }
+
+    .critique-role {
+      font-size: 0.75rem;
+      font-family: var(--font-sans);
+      color: var(--orange-accent);
+      margin-top: 0.2rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    /* Bio & Dossier */
+    .bio-section {
+      padding: 5rem 0 3rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .bio-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .bio-photo-card {
+      border: 1px solid var(--border-active);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg-card);
+      padding: 0.75rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 20px var(--orange-glow);
+    }
+
+    .bio-img {
+      width: 100%;
+      height: 460px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 4px;
+      display: block;
+      filter: contrast(1.05);
+    }
+
+    .bio-text h2 {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+      color: #ffffff;
+    }
+
+    .bio-text h2 span {
+      color: var(--orange-accent);
+    }
+
+    .bio-text p {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      color: #d1d5db;
+      margin-bottom: 1.25rem;
+      line-height: 1.7;
+    }
+
+    .bio-text a {
+      color: var(--orange-accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .bio-text a:hover {
+      text-decoration: underline;
+    }
+
+    /* Correspondence & Representation Section */
+    .correspondence-section {
+      padding: 5rem 0 3rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .dispatch-box {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 2.5rem;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.8);
+    }
+
+    .dispatch-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-top: 1.75rem;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      text-align: left;
+    }
+
+    .form-group label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--orange-accent);
+      font-weight: 600;
+    }
+
+    .form-control {
+      background: #090a0d;
+      border: 1px solid var(--border-subtle);
+      border-radius: 4px;
+      padding: 0.85rem 1rem;
+      color: #ffffff;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      transition: all 0.25s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--orange-accent);
+      box-shadow: 0 0 12px var(--orange-glow);
+    }
+
+    select.form-control {
+      cursor: pointer;
+    }
+
+    select.form-control option {
+      background: #0d0e11;
+      color: #ffffff;
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 140px;
+    }
+
+    /* Modal Reader */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(0, 0, 0, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal-reader {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-active);
+      width: 100%;
+      max-width: 780px;
+      max-height: 88vh;
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.9), 0 0 20px rgba(255, 122, 0, 0.2);
+    }
+
+    .modal-header {
+      padding: 1.25rem 2rem;
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .modal-close:hover {
+      color: var(--orange-accent);
+    }
+
+    .modal-content {
+      padding: 2.5rem;
+      overflow-y: auto;
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      line-height: 1.8;
+      color: #e5e7eb;
+    }
+
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 3rem 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-imprints {
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: var(--orange-accent);
+      font-size: 1.05rem;
+      max-width: 980px;
+      margin: 0 auto 1.25rem;
+      line-height: 1.6;
+    }
+
+    .footer-imprints strong {
+      font-family: var(--font-display);
+      font-style: normal;
+      color: var(--orange-accent);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 820px) {
+      .bio-grid {
+        grid-template-columns: 1fr;
+      }
+      .bio-img {
+        height: 380px;
+      }
+      .match-container {
+        width: 250px;
+        height: 300px;
+        transform: translate(-50%, -55%);
+      }
+      .nav-links {
+        display: none;
+      }
+      .writings-table th:nth-child(3),
+      .writings-table td:nth-child(3) {
+        display: none;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+      .dispatch-box {
+        padding: 1.75rem 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <canvas id="ambient-canvas"></canvas>
+
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#" class="brand-logo">
+        Robert <span>Vickery II</span> &bull; <small>Vickerian Creative Archives</small>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#featured">Headlines</a></li>
+        <li><a href="#writings">Featured Writings</a></li>
+        <li><a href="#works">Folios</a></li>
+        <li><a href="#critiques">Critiques</a></li>
+        <li><a href="#dossier">Dossier</a></li>
+        <li><a href="#dispatch">Dispatch</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <!-- Lit Flickering Match Behind Headline -->
+      <div class="match-container" aria-hidden="true">
+        <div class="match-glow-aura"></div>
+        <div class="match-flame"></div>
+        <div class="match-flame-core"></div>
+        <div class="match-flame-blue"></div>
+        <div class="match-head"></div>
+        <div class="matchstick"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-badge">A Carnivalesque Menagerie of Twisted Ink</div>
+        <h1 class="hero-title">Words on the Wire.<br><span>Thoughts in the Dark.</span></h1>
+        <p class="hero-sub">Where Southern Gothic, dread, and shadowed folklore collide with archival history, fables, and communal witness, curated under the Vickerian imprint by Robert Vickery II.</p>
+        <div class="hero-actions">
+          <a href="#writings" class="btn btn-orange">Featured Writings</a>
+          <a href="#works" class="btn btn-outline">Creative Folios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Headlines, Archival & Institutional Section (Exact Sequential Progression) -->
+    <section class="container" id="featured">
+      <div class="section-head">
+        <h2>Featured <span>Headlines</span> &amp; Impact</h2>
+        <p>Academic Scholarship, National Publications, Historical Archives, and Public Advocacy</p>
+      </div>
+
+      <div class="featured-grid">
+        <!-- 1. Halloween Writing Contest Finalist Selection -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Oct 22, 2026 &bull; International Fiction Adjudication</span>
+            <h3 class="feat-title">Halloween Writing Contest Finalist: Top 5 of 55 Submissions</h3>
+            <p class="feat-desc">Robert Vickery II's psychological horror submission, <em>The Cut-Off at Exit 53</em>, was officially selected on October 22nd, 2026 as a Top 5 Finalist out of 55 international entries in the 2026 CommuterLit.com Halloween Contest. His work will be showcased across the literary platform from October 26th through October 31st.</p>
+          </div>
+          <a href="https://commuterlit.com" target="_blank" rel="noopener noreferrer" class="feat-link">
+            CommuterLit.com Showcase &rarr;
+          </a>
+        </article>
+
+        <!-- 2. Auburn University Partnership: Hunger Solutions Initiative -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Institutional Alliance &bull; Auburn University</span>
+            <h3 class="feat-title">Auburn University Partnership: Basic Needs Degree Pathways</h3>
+            <p class="feat-desc">Dr. Sarah Grace, Program Administrator for Hunger Solutions and the Hunger Solutions Institute at Auburn University, has partnered with Robert Vickery II to develop collegiate degree pathways and professional certifications in basic needs, specializing in food insecurity interventions designed specifically for the urban and rural food deserts of Mobile, Alabama.</p>
+          </div>
+          <a href="https://hsi.auburn.edu/" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Auburn Hunger Solutions Institute &rarr;
+          </a>
+        </article>
+
+        <!-- 3. ACCS Institute: Plate It Forward & Chancellor's Award Nominee -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Statewide Keynote &bull; ACCS Regional Conference (Nov 8&ndash;10)</span>
+            <h3 class="feat-title">ACCS Invited Presenter: Plate It Forward &bull; Chancellor's Award Nominee</h3>
+            <p class="feat-desc">Alabama Community College System invited presenter for the "Plate It Forward" food rescue initiative, co-advisor Robert Vickery II has been invited to bring student leaders to present at the ACCS Regional Conference in Montgomery, Alabama, November 8th through 10th. The initiative is officially nominated for the 2026 Chancellor's Exemplar Program Award recognizing institutional innovation and community impact.</p>
+          </div>
+          <a href="https://www.alabamacca.org/bebold" target="_blank" rel="noopener noreferrer" class="feat-link">
+            ACCA Conference Portal (Be Bold) &rarr;
+          </a>
+        </article>
+
+        <!-- 4. Editor Published: Change Makers (6th Edition) - Plate It Forward -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">National Journal &bull; Phi Theta Kappa Honor Society</span>
+            <h3 class="feat-title">Editor / Published Article: "Plate It Forward" &ndash; Change Makers (6th Edition)</h3>
+            <p class="feat-desc">Featured publication and editorial contribution in Phi Theta Kappa's national <em>Change Makers</em> journal, chronicling the evidence-based "Plate It Forward" food rescue initiative, basic-needs campus distribution, and transformative service learning.</p>
+          </div>
+          <a href="https://issuu.com/ptkstrategicplan/docs/change_makers_6th_edition" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Read Journal Issue &rarr;
+          </a>
+        </article>
+
+        <!-- 5. Reading is Freedom 250 Books Challenge Winner -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Campus Honor &bull; Bishop State Community College</span>
+            <h3 class="feat-title">Reading is Freedom Challenge: Week Two Prize Winner</h3>
+            <p class="feat-desc">Robert Vickery II was named Week Two Prize Winner for the institutional "Reading is Freedom: 250 Books for 250 Years" initiative led by Dr. Pamela Moore at Bishop State Community College. Submitting and reading 10 full-length books during the month, Vickery's marathon pace provided the critical momentum that led to the campus successfully reaching its institutional reading goal.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">Campus Reading Laureate</span>
+        </article>
+
+        <!-- 6. Phi Theta Kappa Campus: Transforming Basic Needs -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Community Spotlight &bull; This Is Alabama</span>
+            <h3 class="feat-title">Phi Theta Kappa: Transforming Campus Basic Needs</h3>
+            <p class="feat-desc">Regional feature spotlighting the Alpha Epsilon Nu PTK chapter led by co-advisor Robert Vickery II at Bishop State, driving innovative multi-campus interventions to combat collegiate food insecurity with institutional dignity.</p>
+          </div>
+          <a href="https://www.facebook.com/AMGThisIsAlabama/photos/when-the-members-of-a-phi-theta-kappa-honor-society-chapter-at-bishop-state-comm/1071566801875524/" target="_blank" rel="noopener noreferrer" class="feat-link">
+            View Feature &rarr;
+          </a>
+        </article>
+
+        <!-- 7. Students Hit Campus Hunger Head-On -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Statewide Press &bull; AL.com</span>
+            <h3 class="feat-title">Students Hit Campus Hunger Head-On With Free Corner Store</h3>
+            <p class="feat-desc">Statewide news feature reporting on the innovative grocery relief model and volunteer logistics, featuring an in-depth interview with Professor Robert Vickery II detailing systemic collegiate food security solutions.</p>
+          </div>
+          <a href="https://www.al.com/life/2026/07/students-hit-campus-hunger-head-on-with-innovative-free-corner-store.html" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Read AL.com Story &rarr;
+          </a>
+        </article>
+
+        <!-- 8. Pantry Logistics & Student Coalition Support -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Community Coalition &bull; Love All Pantry</span>
+            <h3 class="feat-title">Pantry Logistics &amp; Student Coalition Support</h3>
+            <p class="feat-desc">Partner dispatch highlighting logistical operations, retail grocery rescue partnerships, and collaborative distribution networks; article shouts out Robert Vickery II's partnership in data collection for the 103 Corner Store and his efforts as co-advisor of PTK and co-chair for the Food for Thought Faculty Committee.</p>
+          </div>
+          <a href="https://www.facebook.com/loveallpantry/posts/did-you-know-love-all-pantry-at-central-support-the-students-of-bishop-state-com/932237245794978/" target="_blank" rel="noopener noreferrer" class="feat-link">
+            View Partner Dispatch &rarr;
+          </a>
+        </article>
+
+        <!-- 9. 103 Corner Store: 3,000 Food Assistance Services -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Institutional News &bull; Bishop State</span>
+            <h3 class="feat-title">103 Corner Store: 3,000 Food Assistance Services</h3>
+            <p class="feat-desc">Bishop State official release documenting the rapid scaling and community impact of the campus basic-needs relief and grocery distribution network; feature highlights the leadership and frontline efforts of Robert Vickery II, prominently picturing him alongside his dedicated campus relief team.</p>
+          </div>
+          <a href="https://www.bishop.edu/news/103-corner-store-student-led-effort-delivers-3-000-food-assistance-services-in-three-months" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Read Campus Coverage &rarr;
+          </a>
+        </article>
+
+        <!-- 10. Writing Consultant & Coordinator (2024): Airbus Aerospace Program -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Workforce Development &bull; Bishop State LAC (2024)</span>
+            <h3 class="feat-title">Writing Consultant &amp; Coordinator: Airbus Aerospace Program</h3>
+            <p class="feat-desc">Serving as Writing Consultant and Coordinator in 2024 through the Bishop State Learning Assistance Center, Robert Vickery II directed specialized career development seminars for the Airbus Aerospace Program—focusing on advanced technical resume formulation, executive interview preparation, and workplace communication strategies that led directly to a 99% graduation-to-work employment placement rate.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">Workforce Placement Directorship &bull; 99% Placement</span>
+        </article>
+
+        <!-- 11. Invited Presenter & Writing Consultant (2023): Army Corps of Engineers -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Workforce Development Seminar &bull; Bishop State (2023)</span>
+            <h3 class="feat-title">Invited Presenter &amp; Writing Consultant: U.S. Army Corps of Engineers</h3>
+            <p class="feat-desc">In 2023, Robert Vickery II served as invited presenter, writing consultant, and coordinator for workforce development at Bishop State Community College, delivering a comprehensive week-long professional development seminar for the U.S. Army Corps of Engineers centered on high-stakes business communication, technical clarity, and precision corporate writing practices.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">Corporate Workforce Seminar</span>
+        </article>
+
+        <!-- 12. Vickery and Van Gogh Exhibit -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Campus Advocacy &bull; Phi Theta Kappa Partnership</span>
+            <h3 class="feat-title">Vickerian Van Gogh Exhibit: De-Stigmatizing Mental Health</h3>
+            <p class="feat-desc">In 2024, Robert Vickery II partnered with Phi Theta Kappa for Mental Health Week, placing an original Van Gogh piece from the Vickerian Collection on institutional display for two years to bridge conversations dismantling mental health stigma. The masterpiece was selected as the college's official 2024 Christmas card and inspired a collective campus community painting initiative led by artist Lydia Host.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">Campus Exhibition &bull; 2024&ndash;2026</span>
+        </article>
+
+        <!-- 13. Troy Cuts Ribbon on New Center for Student Success -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Campus Dedication &bull; Troy Today</span>
+            <h3 class="feat-title">TROY Cuts Ribbon on New Center for Student Success</h3>
+            <p class="feat-desc">Dedication coverage of the Center for Student Success at the Montgomery Campus; features Robert Vickery II, coordinator of student retention and student success for Troy Montgomery, in expanding student access.</p>
+          </div>
+          <a href="https://today.troy.edu/news/troy-cuts-ribbon-on-new-center-for-student-success-at-montgomery-campus/" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Read Troy Feature &rarr;
+          </a>
+        </article>
+
+        <!-- 14. Academic Death Penalty: The Evolution of Plagiarism -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Keynote Address &bull; CACC Professional Development (2018)</span>
+            <h3 class="feat-title">The Academic Death Penalty: The Evolution of Plagiarism</h3>
+            <p class="feat-desc">Invited speaker and presenter for Central Alabama Community College's 2018 Professional Development seminar. Vickery delivered "The Academic Death Penalty: The Evolution of Plagiarism," using satire to joke that Renaissance surgeon <a href="https://en.wikipedia.org/wiki/Thomas_Vicary" target="_blank" rel="noopener noreferrer" style="color:var(--orange-accent); text-decoration:underline;">Thomas Vicary</a> was his long-lost cousin and history's first plagiarist—framing how borrowed text can be praised in one century and penalized in the next, while tracing the institutional aftermath and ethical repercussions it creates.</p>
+          </div>
+          <a href="https://en.wikipedia.org/wiki/Thomas_Vicary" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Historical Monograph: Thomas Vicary &rarr;
+          </a>
+        </article>
+
+        <!-- 15. Heart of the House / Heart and Soul Award (2016) - Ronald McDonald House RMHC -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Civic Service Honor &bull; Ronald McDonald House Charities (RMHC)</span>
+            <h3 class="feat-title">Heart of the House / Heart &amp; Soul Award (2016)</h3>
+            <p class="feat-desc">Conferred by Ronald McDonald House Charities (RMHC) to recognize exceptional volunteer organizations and campus groups providing hands-on service and direct fundraising for family stays. Presented to Robert Vickery II in 2016 for his innovative student leadership advising the Student Government Association (SGA) at Central Alabama Community College and serving as co-advisor to Phi Theta Kappa's Omicron Upsilon Chapter. Vickery spearheaded the campus "Paint Your Poem" initiative—where students composed original poetry, translated their verses into canvas paintings, and auctioned the artwork alongside a live spoken word open-mic night to raise direct financial contributions supporting families lodging at the Ronald McDonald House.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">RMHC Humanitarian Leadership &bull; 2016</span>
+        </article>
+
+        <!-- 16. Invited Presentation: Graduate Pedagogy & Composition -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Academic Address &bull; Auburn University Montgomery</span>
+            <h3 class="feat-title">Invited Presentation: Graduate Pedagogy &amp; Composition</h3>
+            <p class="feat-desc">Robert Vickery II was invited as guest speaker to address Auburn University Montgomery graduate students and emerging scholars on contemporary pedagogical theory, composition methodologies, and the evolving landscape of higher education instruction.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">Graduate Faculty Colloquium</span>
+        </article>
+
+        <!-- 17. CACC Faculty Council Chair & President's Cabinet (2014-2015) -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Faculty Governance &bull; Central Alabama Community College</span>
+            <h3 class="feat-title">Chair of the Faculty Council &bull; President's Cabinet (2014&ndash;2015)</h3>
+            <p class="feat-desc">At Central Alabama Community College in Alexander City, Alabama, college faculty voted Robert Vickery II as Chair of the Faculty Council for the 2014–2015 academic year, serving concurrently as designated faculty representative on the President's Cabinet to steward shared governance, institutional policy, and instructional advocacy.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">Faculty Governance Record</span>
+        </article>
+
+        <!-- 18. Dr. Robbie Jean Walker Outstanding Adjunct Award -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Faculty Honor &bull; Auburn University Montgomery</span>
+            <h3 class="feat-title">Dr. Robbie Jean Walker Outstanding Adjunct Award (2014&ndash;2015)</h3>
+            <p class="feat-desc">Conferred the prestigious Dr. Robbie Jean Walker Outstanding Adjunct Award, presented to Robert Vickery II, Graduate Teaching Assistant (GTA) and Lecturer for Auburn University Montgomery in the Department of English and Philosophy, honoring exceptional instruction and humanities mentorship.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">Excellence in Teaching Award</span>
+        </article>
+
+        <!-- 19. SEAMLESS Academic Articulation Coordinator -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Institutional Articulation &bull; AUM / Auburn University</span>
+            <h3 class="feat-title">SEAMLESS Academic Articulation Coordinator (2010)</h3>
+            <p class="feat-desc">Appointed in 2010 as coordinator, Robert Vickery II directed the SEAMLESS articulation bridge program connecting Auburn University Montgomery and Auburn University, advancing transfer mobility and academic continuity.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">Program Directorship</span>
+        </article>
+
+        <!-- 20. Confucius Institute ESL Academic Partnership -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Global Exchange &bull; Department of English &amp; Philosophy</span>
+            <h3 class="feat-title">Confucius Institute ESL Academic Partnership</h3>
+            <p class="feat-desc">Partnership with the Confucius Institute at Auburn University Montgomery for the English as a Second Language (ESL) program for scholars from Hubei, China; coordinated by Robert Vickery II for the Department of English and Philosophy.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">International Program Administration</span>
+        </article>
+
+        <!-- 21. Duke University Invited Presentation: MOOC & Writing Formula -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">National Colloquium &bull; Duke University</span>
+            <h3 class="feat-title">Duke University: The x = a + b + c Writing Architecture</h3>
+            <p class="feat-desc">Robert Vickery II was invited as an undergraduate by Duke University to present his proprietary college writing formula, <em>x = a + b + c</em>, exploring rhetorical architecture and examining the pedagogical importance of MOOC (Massive Open Online Course) digital learning environments for contemporary educators.</p>
+          </div>
+          <a href="https://online.duke.edu/moocs-and-opportunities-for-educators/" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Duke Learning Innovation &bull; MOOC Colloquium &rarr;
+          </a>
+        </article>
+
+        <!-- 22. CACC Remembers Holocaust with Educational Exhibit -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Front Page Feature &bull; The Outlook (Vol. 126, No. 78)</span>
+            <h3 class="feat-title">CACC Remembers Holocaust with Educational Exhibit</h3>
+            <p class="feat-desc">Front-page coverage in <em>The Outlook</em> (Alexander City, Alabama, April 19, 2018) highlighting the commemorative educational exhibit curated by Central Alabama Community College English instructor Robert Vickery II, featuring original historical artifacts from the Holocaust from the VICKERIAN collection.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">The Outlook &bull; April 19, 2018 &bull; Vol. 126, No. 78</span>
+        </article>
+
+        <!-- 23. Shoah's Impact Master's Thesis -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Academic Archive &bull; AUM Digital Repository</span>
+            <h3 class="feat-title">The Shoah's Impact on Family Continuity and Paternal Bonds: Understanding the Phenomenology of Father-Son Relationships in Art Spiegelman's Maus and Elie Wiesel's Night</h3>
+            <p class="feat-desc">Complete archival graduate thesis authored by graduate student Robert Vickery II, examining Holocaust generational trauma, paternal continuity, and phenomenological memory across canonical survivor texts.</p>
+          </div>
+          <a href="https://digitalarchives.aum.edu/sites/default/files/2025-02/Thesis_194_Vickery%20II.pdf" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Read Thesis Manuscript &rarr;
+          </a>
+        </article>
+
+        <!-- 24. Pi Kappa Phi Historical Membership Record -->
+        <article class="featured-card">
+          <div>
+            <span class="feat-tag">Fraternal Archive &bull; Pi Kappa Phi Digital Museum</span>
+            <h3 class="feat-title">Pi Kappa Phi Historical Membership Record</h3>
+            <p class="feat-desc">Archival registry and digital preservation entry documenting chapter leadership and archival recovery for Robert Vickery II in the national museum repository.</p>
+          </div>
+          <a href="https://pikapp.historyit.com/items/view/digital-museum/91112/member" target="_blank" rel="noopener noreferrer" class="feat-link">
+            View Museum Record &rarr;
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured Writings Showcase -->
+    <section class="container" id="writings">
+      <div class="writings-spotlight">
+        <div class="section-head" style="margin-top: 0; margin-bottom: 1.5rem;">
+          <h2>Featured <span>Writings</span> &amp; Placements</h2>
+          <p>Writings for Different Competitions and Themes &bull; Folk Horror and Noir, Psychological Horror, Gothic Suspense, Fairy Tales and Fables, and Investigative Nonfiction</p>
+        </div>
+
+        <table class="writings-table">
+          <thead>
+            <tr>
+              <th>Title / Project</th>
+              <th>Genre / Format</th>
+              <th>Status / Outlet / Recognition</th>
+              <th>Action / Links</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- CommuterLit Halloween Horror/Thriller Contest Selection -->
+            <tr>
+              <td>
+                <a href="javascript:void(0)" onclick="openReader('cutoff')" class="writing-title-link">The Cut-Off at Exit 53</a>
+                <small style="color: var(--text-muted); font-size: 0.8rem;">Selected by Editor Nancy K. Clark</small>
+              </td>
+              <td>Halloween Horror / Thriller &bull; Southern Gothic Noir</td>
+              <td>
+                <strong style="color: var(--orange-accent);">Top 5 Finalist (Top 5 of 55 Entries)</strong><br>
+                <em>CommuterLit Halloween Horror / Thriller Contest</em><br>
+                <small style="color: #cbd5e1;">Showcase feature scheduled October 26th &ndash; October 31st; 1st &amp; 2nd place winners announced Monday, October 26th.</small>
+              </td>
+              <td>
+                <div class="table-actions">
+                  <span class="card-link" onclick="openReader('cutoff')">Read Synopsis &rarr;</span>
+                  <a href="https://commuterlit.com" target="_blank" rel="noopener noreferrer" class="action-sublink">CommuterLit.com &nearr;</a>
+                </div>
+              </td>
+            </tr>
+
+            <!-- FanStory: How Gingy Got Ginger-Snapped! (Poem for a Child Contest) -->
+            <tr>
+              <td>
+                <a href="javascript:void(0)" onclick="openReader('gingy')" class="writing-title-link">How Gingy Got Ginger-Snapped!</a>
+                <small style="color: var(--text-muted); font-size: 0.8rem;">Fairy Tales &amp; Fables &bull; Children's Poetry</small>
+              </td>
+              <td>Rhyming Verse / Fable Parable</td>
+              <td>
+                <strong style="color: var(--orange-accent);">Published Contest Entry</strong><br>
+                <em>FanStory "Poem for a Child" Competition</em><br>
+                <small style="color: #cbd5e1;">Active voting and member showcase for children's storytelling verse.</small>
+              </td>
+              <td>
+                <div class="table-actions">
+                  <span class="card-link" onclick="openReader('gingy')">Read Folio &rarr;</span>
+                  <a href="https://www.fanstory.com/displaystory.jsp?id=1194687" target="_blank" rel="noopener noreferrer" class="action-sublink">Read on FanStory &nearr;</a>
+                </div>
+              </td>
+            </tr>
+
+            <!-- FanStory: The Salt Line (No Limits Contest) -->
+            <tr>
+              <td>
+                <a href="javascript:void(0)" onclick="openReader('salt')" class="writing-title-link">The Salt Line</a>
+                <small style="color: var(--text-muted); font-size: 0.8rem;">Mystery, Crime &amp; Thriller Verse</small>
+              </td>
+              <td>Experimental Poetry / Coastal Crime Lore</td>
+              <td>
+                <strong style="color: var(--orange-accent);">FanStory "No Limits" Entry</strong><br>
+                <em>FanStory Poetry Competition</em><br>
+                <small style="color: #cbd5e1;">Submitted to the "No Limits" contest to push experimental boundaries, blending atmospheric crime procedural with Southern Gothic mystery.</small>
+              </td>
+              <td>
+                <div class="table-actions">
+                  <span class="card-link" onclick="openReader('salt')">Read Folio &rarr;</span>
+                  <a href="https://www.fanstory.com/displaystory.jsp?id=1194788" target="_blank" rel="noopener noreferrer" class="action-sublink">Read on FanStory &nearr;</a>
+                </div>
+              </td>
+            </tr>
+
+            <!-- Wergle Flomp Humor Poetry Contest: Five Stars for a Bucket Full of Ghost Dust -->
+            <tr>
+              <td>
+                <a href="javascript:void(0)" onclick="openReader('ghostdust')" class="writing-title-link">Five Stars for a Bucket Full of Ghost Dust</a>
+                <small style="color: var(--text-muted); font-size: 0.8rem;">Humor Poetry / Elegy in Satire</small>
+              </td>
+              <td>Satirical Elegy / Free Verse</td>
+              <td>
+                <strong style="color: var(--orange-accent);">Contest Submission (2026&ndash;2027)</strong><br>
+                <em>Winning Writers &bull; Wergle Flomp Humor Poetry Contest</em><br>
+                <small style="color: #cbd5e1;">Transforms a deeply poignant grief—losing beloved 12-year-old bulldog Vincent—into cathartic humor and absurdist review culture.</small>
+              </td>
+              <td>
+                <div class="table-actions">
+                  <span class="card-link" onclick="openReader('ghostdust')">Read Excerpt &rarr;</span>
+                </div>
+              </td>
+            </tr>
+
+            <!-- Fund for Investigative Journalism Seed Grant Submission -->
+            <tr>
+              <td>
+                <a href="javascript:void(0)" onclick="openReader('fij')" class="writing-title-link">Statutory Shadows</a>
+                <small style="color: var(--text-muted); font-size: 0.8rem;">Archival Investigation &bull; Municipal Legal History</small>
+              </td>
+              <td>Investigative Journalism / Historical Monograph</td>
+              <td>
+                <strong style="color: var(--orange-accent);">Seed Grant Submission (Winter 2027)</strong><br>
+                <em>Fund for Investigative Journalism (FIJ) Early Reporting Grant</em><br>
+                <small style="color: #cbd5e1;"><em>Statutory Shadows: How Post-Reconstruction Southern Municipalities Weaponized Status Offenses to Criminalize Black Sacred Space, 1880–1925.</em></small>
+              </td>
+              <td>
+                <div class="table-actions">
+                  <span class="card-link" onclick="openReader('fij')">Read Prospectus &rarr;</span>
+                </div>
+              </td>
+            </tr>
+
+            <!-- Historical Literary Prose: The Wax and the Wire (Zoetrope All-Story) -->
+            <tr>
+              <td>
+                <a href="javascript:void(0)" onclick="openReader('wax')" class="writing-title-link">The Wax and the Wire</a>
+                <small style="color: var(--text-muted); font-size: 0.8rem;">Southern Gothic Historical Fiction</small>
+              </td>
+              <td>Gothic Suspense / Faulknerian Prose</td>
+              <td>
+                <strong style="color: var(--orange-accent);">Under Review</strong><br>
+                <em>Zoetrope: All-Story 2026 Short Fiction Competition</em><br>
+                <small style="color: #cbd5e1;">A retelling of a historical Florida love story gone awry, crafted in the style of Faulkner's <em>A Rose for Emily</em> and relocated to rural Alabama.</small>
+              </td>
+              <td>
+                <div class="table-actions">
+                  <span class="card-link" onclick="openReader('wax')">Read Folio &rarr;</span>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Creative Folios Grid -->
+    <div class="container">
+      <div class="section-head" style="margin-top: 2rem;">
+        <h2>The <span>Creative</span> Folios</h2>
+        <p>Folk Horror and Noir, Psychological Horror, Gothic Suspense, and Fairy Tales and Fables</p>
+      </div>
+
+      <div class="filter-wrapper" id="works">
+        <button class="filter-btn active" data-filter="all">All Folios</button>
+        <button class="filter-btn" data-filter="prose">Fiction &amp; Lore</button>
+        <button class="filter-btn" data-filter="poetry">Poetry &amp; Petitions</button>
+        <button class="filter-btn" data-filter="songwriting">Songwriting</button>
+      </div>
+
+      <div class="works-grid">
+        <article class="work-card" data-category="prose">
+          <div class="card-body">
+            <span class="card-genre">Halloween Horror / Thriller</span>
+            <h3 class="card-title">The Cut-Off at Exit 53</h3>
+            <p class="card-meta">CommuterLit Halloween Contest Top 5 Selection &bull; Cash Prize Finalist</p>
+            <p class="card-desc">An immersive haunted house attraction in Mobile, Alabama—engineered around regional urban legends, town myths, and shadowed Gulf Coast folklore—derails into genuine psychological horror when the simulation refuses to let its guests leave.</p>
+            <div class="card-action">
+              <span class="card-link" onclick="openReader('cutoff')">Read Synopsis &rarr;</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="poetry">
+          <div class="card-body">
+            <span class="card-genre">Fairy Tales &amp; Fables / Children's Verse</span>
+            <h3 class="card-title">How Gingy Got Ginger-Snapped!</h3>
+            <p class="card-meta">FanStory "Poem for a Child" Contest Entry</p>
+            <p class="card-desc">Baked out of pure spite, fireplace coal-ash, and fermented cider. A gritty, rhythmic children's fable about a confection with a fierce bite that outwits the hearth.</p>
+            <div class="card-action">
+              <span class="card-link" onclick="openReader('gingy')">Read Excerpt &rarr;</span>
+              <a href="https://www.fanstory.com/displaystory.jsp?id=1194687" target="_blank" rel="noopener noreferrer" class="card-link" style="font-size:0.75rem;">FanStory &nearr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="poetry">
+          <div class="card-body">
+            <span class="card-genre">Mystery, Crime &amp; Thriller Verse</span>
+            <h3 class="card-title">The Salt Line</h3>
+            <p class="card-meta">FanStory "No Limits" Contest Entry</p>
+            <p class="card-desc">An experimental poetic exploration testing the outer frontiers of crime writing, tracking murder procedural notes and nocturnal salt margins along the Gulf tide.</p>
+            <div class="card-action">
+              <span class="card-link" onclick="openReader('salt')">Read Full Text &rarr;</span>
+              <a href="https://www.fanstory.com/displaystory.jsp?id=1194788" target="_blank" rel="noopener noreferrer" class="card-link" style="font-size:0.75rem;">FanStory &nearr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 1. Hope Heaven has a Smoking Section -->
+        <article class="work-card" data-category="songwriting">
+          <div class="card-body">
+            <span class="card-genre">Country Song &bull; Adding Hell to Heaven</span>
+            <h3 class="card-title">Hope Heaven has a Smoking Section</h3>
+            <p class="card-meta">Lyrics &amp; Melody by Robert Vickery II</p>
+            <p class="card-desc">Created as a gritty, irreverent country anthem that takes pearly-gate reverence and unapologetically adds a little bit of hell to heaven.</p>
+            <div class="card-action">
+              <span class="card-link" onclick="openReader('song_smoking')">View Overview &rarr;</span>
+              <a href="https://www.youtube.com/watch?v=aVt-8Wa43_8&list=OLAK5uy_mu9DXUkD7Zlp7eYZMYD5Kimmn0uwM1VHY" target="_blank" rel="noopener noreferrer" class="card-link" style="font-size:0.75rem;">Listen on YouTube &nearr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. How Will I Know -->
+        <article class="work-card" data-category="songwriting">
+          <div class="card-body">
+            <span class="card-genre">Songwriting &bull; First Love &amp; Innocence</span>
+            <h3 class="card-title">How Will I Know</h3>
+            <p class="card-meta">Lyrics &amp; Melody by Robert Vickery II</p>
+            <p class="card-desc">Crafted to capture the kinetic rush, unshielded innocence, and vulnerable emotional reckoning that defines first love.</p>
+            <div class="card-action">
+              <span class="card-link" onclick="openReader('song_know')">View Overview &rarr;</span>
+              <a href="https://www.youtube.com/watch?v=vHS-fGU4V7g&list=OLAK5uy_kTb9f0-n7RunrNXZSK-i_qcW7NdzdX6Hw" target="_blank" rel="noopener noreferrer" class="card-link" style="font-size:0.75rem;">Listen on YouTube &nearr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Fifty Percent -->
+        <article class="work-card" data-category="songwriting">
+          <div class="card-body">
+            <span class="card-genre">Songwriting &bull; Cinematic Comedy &amp; Emotion</span>
+            <h3 class="card-title">Fifty Percent</h3>
+            <p class="card-meta">Lyrics &amp; Melody by Robert Vickery II</p>
+            <p class="card-desc">Takes a hilarious cinematic moment and translates it into an authentic musical expression of raw emotion, hesitation, and decisive action.</p>
+            <div class="card-action">
+              <span class="card-link" onclick="openReader('song_fifty')">View Overview &rarr;</span>
+              <a href="https://www.youtube.com/watch?v=G5eARvW3waY&list=OLAK5uy_k31WMGiMxC1kU-a4D1sLbIz0Rmoe6vvJM" target="_blank" rel="noopener noreferrer" class="card-link" style="font-size:0.75rem;">Listen on YouTube &nearr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Feedback / Reviewer Critiques Area: Three Key Pillars -->
+      <section class="critiques-section" id="critiques">
+        <div class="section-head" style="margin-top: 1rem;">
+          <h2>Reviewer <span>Critiques</span> &amp; Feedback</h2>
+          <p>Editorial notices, literary adjudications, and studio feedback across prose, verse, and songwriting</p>
+        </div>
+
+        <div class="critiques-grid">
+          <!-- Pillar 1: Editorial Adjudication (Nancy K. Clark / CommuterLit) -->
+          <article class="critique-card">
+            <div class="critique-quote-mark">&ldquo;</div>
+            <p class="critique-text">&ldquo;Congratulations, your story, The Cutoff at Exit 53, submitted for our Halloween Week 2026 contest, has been placed in the top five and will be showcased October 26th through October 31st. First and second place winners will be announced on Monday, October 26th.&rdquo;</p>
+            <div class="critique-author">Nancy K. Clark</div>
+            <div class="critique-role">Editor &bull; CommuterLit.com</div>
+          </article>
+
+          <!-- Pillar 2: Literary Reviewers / Competition Board -->
+          <article class="critique-card">
+            <div class="critique-quote-mark">&ldquo;</div>
+            <p class="critique-text">Vickery commands the page with bone-deep Southern atmospheric dread. The verse and fiction move with rigorous economy and unsettling psychological suspense, confronting silence and ritual without compromise.</p>
+            <div class="critique-author">Literary Reviewers &amp; Contest Judges</div>
+            <div class="critique-role">Fiction &amp; Poetry Competition Panel</div>
+          </article>
+
+          <!-- Pillar 3: Songwriting & Lyricism Critiques -->
+          <article class="critique-card">
+            <div class="critique-quote-mark">&ldquo;</div>
+            <p class="critique-text">Lyrically haunting, rhythmically disciplined, and steeped in authentic Gulf Coast lineage. The songcraft across the folios carries the gravitas of dark roots narrative—sparse, deliberate, and undeniably cinematic.</p>
+            <div class="critique-author">Studio &amp; A&amp;R Listener Dispatches</div>
+            <div class="critique-role">Songwriting &amp; Production Feedback</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Dossier / Bio Section (Positioned Directly Above Correspondence) -->
+      <section class="bio-section" id="dossier">
+        <div class="bio-grid">
+          <div class="bio-photo-card">
+            <img 
+              src="https://i.postimg.cc/brDcw4qq/BIOO.jpg" 
+              alt="Robert Vickery II seated in private book archive" 
+              class="bio-img" 
+              onerror="this.style.display='none'; document.getElementById('photo-fallback').style.display='flex';"
+            >
+            <div id="photo-fallback" style="display:none; height:460px; align-items:center; justify-content:center; flex-direction:column; background:#090a0d; color:var(--orange-accent); font-family:var(--font-display);">
+              <span>Robert Vickery II</span>
+              <small style="color:var(--text-muted); margin-top:0.5rem;">Vickerian &bull; Author &bull; Educator</small>
+            </div>
+          </div>
+          <div class="bio-text">
+            <h2>The <span>Dossier</span></h2>
+            <p><strong>Robert Vickery II</strong> is an American author, essayist, poet, lyricist, and tenured professor originally from Montgomery, Alabama. His fiction and scholarship traverse Southern Gothic realism, psychological suspense, and the darker, subversive side of classic fairy tales. Bringing sixteen years of higher education instruction in English, literature, and philosophy, his research centers on Gulf Coast Somatic Conjure Theory, Southern material culture, and Mobile Hoodoo traditions, building upon Zora Neale Hurston's ethnography. He lives along the Gulf Coast with his rescue dog, Zeus. Author portfolio and portfolio works on FanStory: <a href="https://www.fanstory.com/mypage.jsp?userid=1078834" target="_blank" rel="noopener noreferrer">Robert Vickery II on FanStory</a>. Creative archive: <a href="https://vickerian.com">vickerian.com</a>.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Correspondence & Representation Section -->
+      <section class="correspondence-section" id="dispatch">
+        <div class="section-head" style="margin-top: 1rem;">
+          <h2>Correspondence &amp; <span>Representation</span></h2>
+          <p>Send to Dispatch &bull; Direct all inquiries regarding editorial submissions, anthology rights, readings, speaking engagements, and musical collaborations below.</p>
+        </div>
+
+        <div class="dispatch-box">
+          <form class="dispatch-form" action="https://formsubmit.co/rdvickeryii@gmail.com" method="POST">
+            <!-- FormSubmit Configuration -->
+            <input type="hidden" name="_subject" value="Vickerian Creative Archive: New Dispatch / Inquiry">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="disp-name">Name / Correspondent</label>
+                <input type="text" id="disp-name" name="name" class="form-control" placeholder="Your Name or Organization" required>
+              </div>
+              <div class="form-group">
+                <label for="disp-email">Return Email Address</label>
+                <input type="email" id="disp-email" name="email" class="form-control" placeholder="your.name@domain.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="disp-category">Inquiry Category</label>
+              <select id="disp-category" name="category" class="form-control" required>
+                <option value="Literary Publishing and Rights">Literary Publishing and Rights</option>
+                <option value="Anthology and Journal Submissions">Anthology and Journal Submissions</option>
+                <option value="Audio or Musical Production">Audio or Musical Production</option>
+                <option value="Academic and Speaking Engagements">Academic and Speaking Engagements</option>
+                <option value="General Correspondence">General Correspondence</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="disp-message">Message / Dispatch</label>
+              <textarea id="disp-message" name="message" class="form-control" placeholder="Detail the parameters of your project, publication timeline, reading event, or collaboration request..." required></textarea>
+            </div>
+
+            <div style="text-align: center; margin-top: 1rem;">
+              <button type="submit" class="btn btn-orange" style="width: 100%; max-width: 320px;">Transmit Dispatch &rarr;</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Reader Modal -->
+  <div class="modal-overlay" id="reader-modal" onclick="closeReader(event)">
+    <div class="modal-reader" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 id="modal-title" style="font-family: var(--font-display); color: var(--orange-accent);">Title</h3>
+        <button class="modal-close" onclick="closeReaderModal()">&times;</button>
+      </div>
+      <div class="modal-content" id="modal-text"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-imprints">
+        Vickerian Creative&mdash;Surgical mischief. Calibrated impact.
+      </div>
+      <div style="font-family: var(--font-display); font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem; letter-spacing: 0.1em; text-transform: uppercase;">
+        Vickerian Records
+      </div>
+      <p>&copy; 2026 Robert Vickery II &bull; Vickerian. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Category Filtering
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.work-card');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+
+        cards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Excerpt Database
+    const excerpts = {
+      cutoff: `<h4>The Cut-Off at Exit 53</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Selected by Editor Nancy K. Clark for the CommuterLit Halloween Horror / Thriller 2026 Contest (Top 5 Finalist &bull; Cash Prize Showcase). Scheduled for showcase feature October 26th &ndash; October 31st, 2026; 1st and 2nd place winners announced Monday, October 26th.</em></p><p><strong>Synopsis:</strong> Set against the shadowed backdrop of Mobile, Alabama, <em>The Cut-Off at Exit 53</em> tracks a high-concept immersive haunted attraction engineered inside an abandoned warehouse district. Designed around deep-seated Gulf Coast urban legends, town myths, and local folklore that native Mobilians whisper after midnight, the production derails when participants realize the staging is no longer simulated, the exits have sealed, and the presence moving through the walls was never part of the cast.</p><br><p>&ldquo;The wipers on the sedan had given up on clearing the glass twenty miles south of Evergreen. They merely dragged a greasy gray film of sleet back and forth across the windshield, turning the taillights of long-haul semis into bleeding smears of crimson...&rdquo;</p>`,
       gingy: `<h4>How Gingy Got Ginger-Snapped!</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Published Contest Entry for the FanStory "Poem for a Child" Competition &bull; <a href="https://www.fanstory.com/displaystory.jsp?id=1194687" target="_blank" rel="noopener noreferrer" style="color:var(--orange-bright);">View Live on FanStory &nearr;</a></em></p><p>The witch did not use standard baker’s molasses. She used blackstrap dregs boiled down in an iron washpot, and instead of ginger root, she ground up dried dandelion taproots and horse-radish cured in chimney soot.</p><br><p>When the oven latch gave way, there was no cheerful piping of icing or peppermint cheer. He stood on the cookie sheet smelling like bitter vinegar and wet coal, his currant eyes hardened into cold flint.</p>`,
       salt: `<h4>The Salt Line</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>FanStory "No Limits" Contest Entry &bull; <a href="https://www.fanstory.com/displaystory.jsp?id=1194788" target="_blank" rel="noopener noreferrer" style="color:var(--orange-bright);">View Live on FanStory &nearr;</a></em></p><p>Submitted to the "No Limits" competition to push formal constraints and experiment with literary craft, <em>The Salt Line</em> uses a stripped, observant voice to weave suspense, crime procedural, and coastal isolation into verse.</p><br><p>The line is not drawn where the foam breaks white across the sand spit. It is marked five paces inland, where the scrub pine refuses to grow and the dried salt forms a crust so brittle it whispers under boot leather.</p>`,
       ghostdust: `<h4>Five Stars for a Bucket Full of Ghost Dust</h4><br><p style="color:var(--orange-accent); font-size:0.95rem; margin-bottom:1rem;"><em>Submitted to Winning Writers for the Wergle Flomp Humor Poetry Contest 2026&ndash;2027.</em></p><p><strong>Craft &amp; Context:</strong> An elegy disguised as an Amazon product review. Written after the heartbreaking loss of Vincent, a beloved 12-year-old bulldog whose stubbornness and snore could register on local seismographs. Rather than succumbing to pure sentimentality, the poem navigates profound grief through wry humor, absurdist consumer ratings, and the sheer indignity of trying to fit twelve years of companion chaos into a small brass urn.</p><br><p style="font-style: italic; color: #ff9933; line-height: 1.7;">&ldquo;Item arrived on time, though the package felt light,<br>For forty-five pounds of pure bull-headed spite...&rdquo;</p>`,
