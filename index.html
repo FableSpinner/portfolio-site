@@ -435,6 +435,72 @@
       margin-bottom: 1.5rem;
     }
 
+    /* Dedicated Music Awards & Milestones Section */
+    .music-awards-section {
+      padding: 2rem 0 4rem;
+    }
+
+    .music-award-feature {
+      background: linear-gradient(155deg, rgba(255, 122, 0, 0.08) 0%, var(--bg-card) 60%);
+      border: 1px solid var(--border-active);
+      border-radius: 8px;
+      padding: 2.25rem;
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 2.5rem;
+      align-items: center;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.8), 0 0 20px var(--orange-glow);
+    }
+
+    .music-award-img-wrap {
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      overflow: hidden;
+      background: #090a0d;
+    }
+
+    .music-award-img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .music-award-meta {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--orange-accent);
+      margin-bottom: 0.65rem;
+      display: block;
+    }
+
+    .music-award-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+      color: #ffffff;
+      line-height: 1.3;
+      margin-bottom: 1rem;
+    }
+
+    .music-award-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 1.25rem 0 1.5rem;
+    }
+
+    .stat-pill {
+      background: rgba(255, 122, 0, 0.1);
+      border: 1px solid var(--border-subtle);
+      color: var(--orange-bright);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
     /* Featured Coverage Grid */
     .featured-grid {
       display: grid;
@@ -977,8 +1043,12 @@
     }
 
     @media (max-width: 820px) {
-      .bio-grid {
+      .bio-grid,
+      .music-award-feature {
         grid-template-columns: 1fr;
+      }
+      .music-award-feature {
+        padding: 1.5rem;
       }
       .bio-img {
         height: 380px;
@@ -1015,6 +1085,7 @@
       </a>
       <ul class="nav-links">
         <li><a href="#honors">Honors</a></li>
+        <li><a href="#music-awards">Music Awards</a></li>
         <li><a href="#featured">Headlines</a></li>
         <li><a href="#writings">Featured Writings</a></li>
         <li><a href="#works">Folios</a></li>
@@ -1043,6 +1114,7 @@
         <p class="hero-sub">Where Southern Gothic, dread, and shadowed folklore collide with archival history, fables, and communal witness, curated under the Vickerian imprint by Robert Vickery II.</p>
         <div class="hero-actions">
           <a href="#honors" class="btn btn-orange">Major Honors</a>
+          <a href="#music-awards" class="btn btn-outline">Music Awards</a>
           <a href="#writings" class="btn btn-outline">Featured Writings</a>
           <a href="#works" class="btn btn-outline">Creative Folios</a>
         </div>
@@ -1082,30 +1154,66 @@
         </article>
 
         <!-- 3. December 2026 — PTK Recognizes Advisor Vickery & Alpha Epsilon Nu -->
-       <article class="honor-card">
-  <div>
-    <span class="honor-badge">December 2026 &bull; National PTK Feature</span>
-    <h3 class="honor-title">PTK Recognizes Advisor Vickery &amp; Alpha Epsilon Nu for Plate It Forward</h3>
-    <p class="honor-desc">Phi Theta Kappa Honor Society's national publication spotlights Advisor Robert Vickery II and Bishop State's Alpha Epsilon Nu chapter for making history through the <em>Plate It Forward: Food Insecurity Initiative</em>—<strong>shattering 4 historical firsts</strong>: a <strong>first for Bishop State</strong>, a <strong>first for an HBCU</strong>, a <strong>first for the Alabama Community College System (ACCS)</strong>, and a <strong>first for a student-led initiative</strong>. The feature celebrates their national Bellwether Award selection, reaching the <strong>Top 30 nationwide</strong> and <strong>Top 10 in the Planning, Governance, and Finance category</strong>.</p>
-  </div>
-  <a href="https://www.ptk.org/plate-it-forward-bishop-states-alpha-epsilon-nu-chapter-makes-history-as-a-bellwether-finalist/" target="_blank" rel="noopener noreferrer" class="feat-link">
-    Read PTK National Feature &rarr;
-  </a>
-</article>
+        <article class="honor-card">
+          <div>
+            <span class="honor-badge">December 2026 &bull; National PTK Feature</span>
+            <h3 class="honor-title">PTK Recognizes Advisor Vickery &amp; Alpha Epsilon Nu for Plate It Forward</h3>
+            <p class="honor-desc">Phi Theta Kappa Honor Society's national publication spotlights Advisor Robert Vickery II and Bishop State's Alpha Epsilon Nu chapter for making history through the <em>Plate It Forward: Food Insecurity Initiative</em>—<strong>shattering 4 historical firsts</strong>: a <strong>first for Bishop State</strong>, a <strong>first for an HBCU</strong>, a <strong>first for the Alabama Community College System (ACCS)</strong>, and a <strong>first for a student-led initiative</strong>. The feature celebrates their national Bellwether Award selection, reaching the <strong>Top 30 nationwide</strong> and <strong>Top 10 in the Planning, Governance, and Finance category</strong>.</p>
+          </div>
+          <a href="https://www.ptk.org/plate-it-forward-bishop-states-alpha-epsilon-nu-chapter-makes-history-as-a-bellwether-finalist/" target="_blank" rel="noopener noreferrer" class="feat-link">
+            Read PTK National Feature &rarr;
+          </a>
+        </article>
+
+        <!-- 4. December 21, 2026 — NASPA Student Success Knowledge Communities Award -->
+        <article class="honor-card">
+          <div>
+            <span class="honor-badge">December 21, 2026 &bull; National Award</span>
+            <h3 class="honor-title">2027 NASPA Data Informed Student Success Award &mdash; Plate It Forward</h3>
+            <p class="honor-desc">Conferred by <strong>NASPA</strong> (Student Affairs Administrators in Higher Education), the leading association for the advancement, health, and sustainability of the student affairs profession. Its <strong>Student Success Knowledge Community</strong> connects higher education leaders to identify evidence-based practices that improve retention, persistence, and basic-needs equity. On December 21, 2026, Robert Vickery II and the <em>Plate It Forward Initiative</em> won the <strong>2027 Data Informed Student Success Award</strong> for combating collegiate food insecurity—distributing <strong>over 25 tons of food</strong> and saving students <strong>over $200,000 in grocery costs</strong>, with recognition featured ahead of the 2027 NASPA Annual Conference.</p>
+          </div>
+          <a href="https://events.naspa.org/e/2027-naspa-annual-conference" target="_blank" rel="noopener noreferrer" class="feat-link">
+            2027 NASPA Annual Conference &rarr;
+          </a>
+        </article>
       </div>
     </section>
 
-    <!-- 4. December 21, 2026 — NASPA Student Success Knowledge Communities Award -->
-<article class="honor-card">
-  <div>
-    <span class="honor-badge">December 21, 2026 &bull; National Award</span>
-    <h3 class="honor-title">2027 NASPA Data Informed Student Success Award &mdash; Plate It Forward</h3>
-    <p class="honor-desc">Conferred by <strong>NASPA</strong> (Student Affairs Administrators in Higher Education), the leading association for the advancement, health, and sustainability of the student affairs profession. Its <strong>Student Success Knowledge Community</strong> connects higher education leaders to identify evidence-based practices that improve retention, persistence, and basic-needs equity. On December 21, 2026, Robert Vickery II and the <em>Plate It Forward Initiative</em> won the <strong>2027 Data Informed Student Success Award</strong> for combating collegiate food insecurity—distributing <strong>over 25 tons of food</strong> and saving students <strong>over $200,000 in grocery costs</strong>, with recognition featured ahead of the 2027 NASPA Annual Conference.</p>
-  </div>
-  <a href="https://events.naspa.org/e/2027-naspa-annual-conference" target="_blank" rel="noopener noreferrer" class="feat-link">
-    2027 NASPA Annual Conference &rarr;
-  </a>
-</article>
+    <!-- Dedicated Music Awards & Independent Label Milestones Section -->
+    <section class="container music-awards-section" id="music-awards">
+      <div class="section-head">
+        <h2>Music <span>Awards</span> &amp; Milestones</h2>
+        <p>Independent Releases &amp; Streaming Recognition under Vickerian Records</p>
+      </div>
+
+      <article class="music-award-feature">
+        <div class="music-award-img-wrap">
+          <img
+            src="10kPressRelease_2.jpg"
+            alt="Over 1.2 Million Seconds Streamed in Year One: UnitedMasters Recognizes Independent Label Vickerian Records — 10K+ Streams"
+            class="music-award-img"
+          >
+        </div>
+
+        <div>
+          <span class="honor-badge">January 2027 &bull; UnitedMasters Independent Spotlight</span>
+          <span class="music-award-meta">Artist Milestone &bull; 2026 Wrapped for Artists</span>
+          <h3 class="music-award-title">Over 1.2 Million Seconds Streamed in Year One: UnitedMasters Recognizes Independent Label Vickerian Records</h3>
+          <p class="honor-desc">
+            A debut-year milestone built from the ground up with <strong>100% organic growth</strong> across catalogs released under independent label <strong>Vickerian Records</strong>. In an era where over 100,000 tracks are uploaded daily, breaking through without a major label or ad budget is rare. Within its first year of independent releases, Vickerian Records surpassed <strong>1.2 million seconds (20,000+ minutes / 333+ hours)</strong> of playtime across Apple Music, Spotify, and Pandora—officially recognized by UnitedMasters.
+          </p>
+
+          <div class="music-award-stats">
+            <span class="stat-pill">10K+ Streams</span>
+            <span class="stat-pill">1.2M+ Seconds</span>
+            <span class="stat-pill">20,000+ Minutes</span>
+            <span class="stat-pill">333+ Hours</span>
+          </div>
+
+          <span class="feat-link" style="color: var(--text-muted);">Powered by UnitedMasters &bull; Vickerian Records</span>
+        </div>
+      </article>
+    </section>
 
     <!-- Featured Headlines, Archival & Institutional Section (Exact Sequential Progression) -->
     <section class="container" id="featured">
