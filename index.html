@@ -435,6 +435,152 @@
       margin-bottom: 1.5rem;
     }
 
+    /* Dedicated Badges & Official Distinctions Section */
+    .badges-section {
+      padding: 2.5rem 0 4rem;
+    }
+
+    .badges-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .badge-card {
+      background: linear-gradient(170deg, rgba(255, 255, 255, 0.04) 0%, var(--bg-card) 60%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 2.5rem 1.75rem 2rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .badge-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--orange-accent);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85), 0 0 24px var(--orange-glow);
+    }
+
+    .badge-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+    }
+
+    .badge-card.gold-tier::before {
+      background: linear-gradient(90deg, #b8860b, #ffd700, #ff7a00, #ffd700, #b8860b);
+    }
+
+    .badge-card.first-place::before {
+      background: linear-gradient(90deg, #7f1d1d, #dc2626, #ffd700, #dc2626, #7f1d1d);
+    }
+
+    .badge-card.second-place::before {
+      background: linear-gradient(90deg, #1e3a8a, #2563eb, #ffd700, #2563eb, #1e3a8a);
+    }
+
+    /* Official Seal / Medallion Visual */
+    .badge-emblem {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      position: relative;
+      box-shadow: 0 0 0 4px rgba(255, 215, 0, 0.25), 0 8px 20px rgba(0, 0, 0, 0.75);
+    }
+
+    .badge-card.gold-tier .badge-emblem {
+      background: radial-gradient(circle at 30% 30%, #ffd700, #d97706 60%, #78350f 100%);
+      color: #050505;
+      border: 2px solid #fef08a;
+    }
+
+    .badge-card.first-place .badge-emblem {
+      background: radial-gradient(circle at 30% 30%, #ef4444, #991b1b 65%, #450a0a 100%);
+      color: #ffd700;
+      border: 2px solid #ffd700;
+    }
+
+    .badge-card.second-place .badge-emblem {
+      background: radial-gradient(circle at 30% 30%, #3b82f6, #1e3a8a 65%, #0f172a 100%);
+      color: #ffd700;
+      border: 2px solid #ffd700;
+    }
+
+    .emblem-rank {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .emblem-sub {
+      font-size: 0.62rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      margin-top: 0.15rem;
+    }
+
+    .badge-issuer {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--orange-accent);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .badge-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      color: #ffffff;
+      line-height: 1.3;
+      margin-bottom: 0.65rem;
+    }
+
+    .badge-work {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.2rem;
+      color: #f8fafc;
+      margin-bottom: 0.75rem;
+    }
+
+    .badge-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 1.25rem;
+    }
+
+    .badge-pill {
+      margin-top: auto;
+      display: inline-block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      color: var(--orange-bright);
+      background: rgba(255, 122, 0, 0.08);
+      font-weight: 600;
+    }
+
     /* Featured Coverage Grid */
     .featured-grid {
       display: grid;
@@ -1015,6 +1161,7 @@
       </a>
       <ul class="nav-links">
         <li><a href="#honors">Honors</a></li>
+        <li><a href="#badges">Badges</a></li>
         <li><a href="#featured">Headlines</a></li>
         <li><a href="#writings">Featured Writings</a></li>
         <li><a href="#works">Folios</a></li>
@@ -1043,6 +1190,7 @@
         <p class="hero-sub">Where Southern Gothic, dread, and shadowed folklore collide with archival history, fables, and communal witness, curated under the Vickerian imprint by Robert Vickery II.</p>
         <div class="hero-actions">
           <a href="#honors" class="btn btn-orange">Major Honors</a>
+          <a href="#badges" class="btn btn-outline">Official Badges</a>
           <a href="#writings" class="btn btn-outline">Featured Writings</a>
           <a href="#works" class="btn btn-outline">Creative Folios</a>
         </div>
@@ -1056,7 +1204,8 @@
         <p>Reverse Chronological Timeline of International Literary Awards &amp; National Higher Education Distinctions</p>
       </div>
 
-        <!-- 2. December 21, 2026 — NASPA Student Success Knowledge Communities Award -->
+      <div class="honors-grid">
+        <!-- 1. December 21, 2026 — NASPA Student Success Knowledge Communities Award -->
         <article class="honor-card">
           <div>
             <span class="honor-badge">December 21, 2026 &bull; National Award</span>
@@ -1068,7 +1217,7 @@
           </a>
         </article>
 
-        <!-- 3. December 2026 — PTK Recognizes Advisor Vickery & Alpha Epsilon Nu -->
+        <!-- 2. December 2026 — PTK Recognizes Advisor Vickery & Alpha Epsilon Nu -->
         <article class="honor-card">
           <div>
             <span class="honor-badge">December 2026 &bull; National PTK Feature</span>
@@ -1080,7 +1229,7 @@
           </a>
         </article>
 
-        <!-- 4. November 13, 2026 — Top 10 Bellwether Award Finalist -->
+        <!-- 3. November 13, 2026 — Top 10 Bellwether Award Finalist -->
         <article class="honor-card">
           <div>
             <span class="honor-badge">November 13, 2026 &bull; Top 10 National Finalist</span>
@@ -1092,7 +1241,7 @@
           </a>
         </article>
 
-        <!-- 5. Week of Oct 31, 2026 — Second Place International Writing Cash Competition -->
+        <!-- 4. Week of Oct 31, 2026 — Second Place International Writing Cash Competition -->
         <article class="honor-card">
           <div>
             <span class="honor-badge">Week of Oct 31, 2026 &bull; 2nd Place Cash Prize</span>
@@ -1102,6 +1251,55 @@
           <a href="https://commuterlit.com/?s=robert+vickery" target="_blank" rel="noopener noreferrer" class="feat-link">
             Read Award Feature on CommuterLit &rarr;
           </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Dedicated Badges & Official Distinctions Section -->
+    <section class="container badges-section" id="badges">
+      <div class="section-head">
+        <h2>Official <span>Badges</span> &amp; Distinctions</h2>
+        <p>Verified Streaming Milestones &amp; Competitive Literary Placements</p>
+      </div>
+
+      <div class="badges-grid">
+        <!-- Badge 1: UnitedMasters 10K+ Streams -->
+        <article class="badge-card gold-tier">
+          <div class="badge-emblem" aria-hidden="true">
+            <span class="emblem-rank">10K+</span>
+            <span class="emblem-sub">Streams</span>
+          </div>
+          <span class="badge-issuer">UnitedMasters &bull; 2026 Wrapped</span>
+          <h3 class="badge-title">2026 Wrapped for Artists</h3>
+          <p class="badge-work">&ldquo;Vickerian Records &mdash; Independent Creator&rdquo;</p>
+          <p class="badge-desc">Officially recognized debut-year milestone surpassing <strong>10,000+ organic streams</strong> across Apple Music, Spotify, and Pandora.</p>
+          <span class="badge-pill">Verified Streaming Seal</span>
+        </article>
+
+        <!-- Badge 2: FanStory 1st Place — Bad Invention -->
+        <article class="badge-card first-place">
+          <div class="badge-emblem" aria-hidden="true">
+            <span class="emblem-rank">1st</span>
+            <span class="emblem-sub">Place</span>
+          </div>
+          <span class="badge-issuer">FanStory &bull; Contest Winner</span>
+          <h3 class="badge-title">&ldquo;Bad Invention&rdquo; Contest</h3>
+          <p class="badge-work">The Nursery Swiffer</p>
+          <p class="badge-desc">Awarded <strong>First Place</strong> to Robert Vickery II in FanStory&rsquo;s competitive &ldquo;Bad Invention&rdquo; writing contest.</p>
+          <span class="badge-pill">First Place Rosette</span>
+        </article>
+
+        <!-- Badge 3: FanStory 2nd Place — Write A Sonnet -->
+        <article class="badge-card second-place">
+          <div class="badge-emblem" aria-hidden="true">
+            <span class="emblem-rank">2nd</span>
+            <span class="emblem-sub">Place</span>
+          </div>
+          <span class="badge-issuer">FanStory &bull; Contest Runner-Up</span>
+          <h3 class="badge-title">&ldquo;Write A Sonnet&rdquo; Contest</h3>
+          <p class="badge-work">The Sweet Relief of Spite</p>
+          <p class="badge-desc">Awarded <strong>Second Place</strong> to Robert Vickery II in FanStory&rsquo;s formal &ldquo;Write A Sonnet&rdquo; poetry competition.</p>
+          <span class="badge-pill">Second Place Rosette</span>
         </article>
       </div>
     </section>
