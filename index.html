@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Robert Vickery II | Vickerian Creative Archives</title>
-  <meta name="description" content="Official creative portfolio of Robert Vickery II. American author, essayist, poet, lyricist, and tenured professor.">
+  <meta name="description" content="Official creative portfolio of Robert Vickery II. American author, essayist, poet, lyricist, composer, producer, and tenured professor.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -103,14 +103,14 @@
 
     .nav-links {
       display: flex;
-      gap: 1.5rem;
+      gap: 1.35rem;
       list-style: none;
     }
 
     .nav-links a {
       color: var(--text-muted);
       text-decoration: none;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       transition: all 0.25s ease;
@@ -579,6 +579,45 @@
       color: var(--orange-bright);
       background: rgba(255, 122, 0, 0.08);
       font-weight: 600;
+    }
+
+    /* Dedicated Music & Spoken Word Section */
+    .music-section {
+      padding: 3rem 0 4rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .music-intro {
+      max-width: 780px;
+      margin: 0 auto 2.5rem;
+      text-align: center;
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      color: #d1d5db;
+      line-height: 1.7;
+    }
+
+    .music-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .music-card {
+      background: linear-gradient(165deg, rgba(255, 122, 0, 0.06) 0%, var(--bg-card) 65%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.3s ease;
+    }
+
+    .music-card:hover {
+      border-color: var(--orange-accent);
+      transform: translateY(-4px);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.8), 0 0 18px var(--orange-glow);
     }
 
     /* Featured Coverage Grid */
@@ -1162,6 +1201,7 @@
       <ul class="nav-links">
         <li><a href="#honors">Honors</a></li>
         <li><a href="#badges">Badges</a></li>
+        <li><a href="#music">Music</a></li>
         <li><a href="#featured">Headlines</a></li>
         <li><a href="#writings">Featured Writings</a></li>
         <li><a href="#works">Folios</a></li>
@@ -1187,20 +1227,20 @@
       <div class="hero-content">
         <div class="hero-badge">A Carnivalesque Menagerie of Twisted Ink</div>
         <h1 class="hero-title">Words on the Wire.<br><span>Thoughts in the Dark.</span></h1>
-        <p class="hero-sub">Where Southern Gothic, dread, and shadowed folklore collide with archival history, fables, and communal witness, curated under the Vickerian imprint by Robert Vickery II.</p>
+        <p class="hero-sub">Where Southern Gothic, dread, and shadowed folklore collide with archival history, fables, poetry, spoken word, and music&mdash;evoking the archetypal emotions of everyday living under the Vickerian imprint by Robert Vickery II.</p>
         <div class="hero-actions">
           <a href="#honors" class="btn btn-orange">Major Honors</a>
           <a href="#badges" class="btn btn-outline">Official Badges</a>
-          <a href="#writings" class="btn btn-outline">Featured Writings</a>
+          <a href="#music" class="btn btn-outline">Music &amp; Spoken Word</a>
           <a href="#works" class="btn btn-outline">Creative Folios</a>
         </div>
       </div>
     </section>
 
-    <!-- Dedicated Major Honors & National Recognition Section (Reverse Chronological Order) -->
+    <!-- Dedicated Major Honors: National & International Recognition Section (Reverse Chronological Order) -->
     <section class="container honors-section" id="honors">
       <div class="section-head">
-        <h2>Major <span>Honors</span> &amp; National Recognition</h2>
+        <h2>Major <span>Honors</span>: National &amp; International Recognition</h2>
         <p>Reverse Chronological Timeline of International Literary Awards &amp; National Higher Education Distinctions</p>
       </div>
 
@@ -1252,6 +1292,16 @@
             Read Award Feature on CommuterLit &rarr;
           </a>
         </article>
+
+        <!-- 5. 2016 — Heart of the House / Heart and Soul Award (RMHC) -->
+        <article class="honor-card">
+          <div>
+            <span class="honor-badge">2016 &bull; RMHC Humanitarian Leadership</span>
+            <h3 class="honor-title">Heart of the House / Heart &amp; Soul Award &mdash; Ronald McDonald House Charities</h3>
+            <p class="honor-desc">Conferred by Ronald McDonald House Charities (RMHC) to recognize exceptional volunteer organizations and campus groups providing hands-on service and direct fundraising for family stays. Presented to Robert Vickery II in 2016 for his innovative student leadership advising the Student Government Association (SGA) at Central Alabama Community College and serving as co-advisor to Phi Theta Kappa's Omicron Upsilon Chapter. Vickery spearheaded the campus &ldquo;Paint Your Poem&rdquo; initiative—where students composed original poetry, translated their verses into canvas paintings, and auctioned the artwork alongside a live spoken word open-mic night to raise direct financial contributions supporting families lodging at the Ronald McDonald House.</p>
+          </div>
+          <span class="feat-link" style="color: var(--text-muted);">Ronald McDonald House Charities &bull; 2016</span>
+        </article>
       </div>
     </section>
 
@@ -1276,36 +1326,86 @@
           <span class="badge-pill">Verified Streaming Seal</span>
         </article>
 
-        <!-- Badge 2: FanStory 1st Place — Bad Invention -->
+        <!-- Badge 2: FanStory 1st Place — Bad Invention (60 days ago = November 2, 2026) -->
         <article class="badge-card first-place">
           <div class="badge-emblem" aria-hidden="true">
             <span class="emblem-rank">1st</span>
             <span class="emblem-sub">Place</span>
           </div>
-          <span class="badge-issuer">FanStory &bull; Contest Winner</span>
+          <span class="badge-issuer">November 2, 2026 &bull; FanStory Winner</span>
           <h3 class="badge-title">&ldquo;Bad Invention&rdquo; Contest</h3>
           <p class="badge-work">The Nursery Swiffer</p>
-          <p class="badge-desc">Awarded <strong>First Place</strong> to Robert Vickery II in FanStory&rsquo;s &ldquo;Bad Invention&rdquo; contest, which invites writers to share one or more ideas for a fictional invention that would make the world worse.</p>
+          <p class="badge-desc">Awarded <strong>First Place</strong> to Robert Vickery II on <strong>November 2, 2026</strong> in FanStory&rsquo;s &ldquo;Bad Invention&rdquo; contest, which invites writers to share one or more ideas for a fictional invention that would make the world worse.</p>
           <a href="https://www.fanstory.com/displaystory.jsp?id=1194893" target="_blank" rel="noopener noreferrer" class="feat-link" style="margin-bottom: 1rem;">
             Read on FanStory &rarr;
           </a>
           <span class="badge-pill">First Place Rosette</span>
         </article>
 
-        <!-- Badge 3: FanStory 2nd Place — Write A Sonnet -->
+        <!-- Badge 3: FanStory 2nd Place — Write A Sonnet (64 days ago = October 29, 2026) -->
         <article class="badge-card second-place">
           <div class="badge-emblem" aria-hidden="true">
             <span class="emblem-rank">2nd</span>
             <span class="emblem-sub">Place</span>
           </div>
-          <span class="badge-issuer">FanStory &bull; Contest Runner-Up</span>
+          <span class="badge-issuer">October 29, 2026 &bull; FanStory Runner-Up</span>
           <h3 class="badge-title">&ldquo;Write A Sonnet&rdquo; Contest</h3>
           <p class="badge-work">The Sweet Relief of Spite</p>
-          <p class="badge-desc">Awarded <strong>Second Place</strong> to Robert Vickery II in FanStory&rsquo;s &ldquo;Write A Sonnet&rdquo; poetry contest. A sonnet is a poem of 14 lines that follows a strict rhyme scheme, often about love.</p>
+          <p class="badge-desc">Awarded <strong>Second Place</strong> to Robert Vickery II on <strong>October 29, 2026</strong> in FanStory&rsquo;s &ldquo;Write A Sonnet&rdquo; poetry contest. A sonnet is a poem of 14 lines that follows a strict rhyme scheme, often about love.</p>
           <a href="https://www.fanstory.com/displaystory.jsp?id=1194879" target="_blank" rel="noopener noreferrer" class="feat-link" style="margin-bottom: 1rem;">
             Read on FanStory &rarr;
           </a>
           <span class="badge-pill">Second Place Rosette</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Dedicated Music, Poetry & Spoken Word Section -->
+    <section class="container music-section" id="music">
+      <div class="section-head" style="margin-top: 1.5rem;">
+        <h2><span>Music</span>, Poetry &amp; Spoken Word</h2>
+        <p>Sonic Storytelling Built to Evoke the Archetypal Emotions of Everyday Living</p>
+      </div>
+
+      <p class="music-intro">
+        Produced under <strong>Vickerian Records</strong>, this catalog pairs original <strong>poetry</strong>, <strong>spoken word</strong>, and <strong>lyricism</strong> with evocative instrumentation—giving voice to the archetypal emotions of everyday living: longing, grief, humor, faith, doubt, defiance, and grace.
+      </p>
+
+      <div class="music-grid">
+        <article class="music-card">
+          <div>
+            <span class="feat-tag">Country &bull; Reverence &amp; Imperfection</span>
+            <h3 class="feat-title">Hope Heaven has a Smoking Section</h3>
+            <p class="feat-desc">A gritty, irreverent roots anthem that blends poetic honesty with human imperfection—asking whether grace leaves room for a quiet ember on the back porch.</p>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:1rem;">
+            <span class="card-link" onclick="openReader('song_smoking')">View Overview &rarr;</span>
+            <a href="https://www.youtube.com/watch?v=aVt-8Wa43_8&list=OLAK5uy_mu9DXUkD7Zlp7eYZMYD5Kimmn0uwM1VHY" target="_blank" rel="noopener noreferrer" class="feat-link">Listen &nearr;</a>
+          </div>
+        </article>
+
+        <article class="music-card">
+          <div>
+            <span class="feat-tag">Acoustic Narrative &bull; First Love &amp; Wonder</span>
+            <h3 class="feat-title">How Will I Know</h3>
+            <p class="feat-desc">A lyrical meditation on vulnerability, hesitation, and the kinetic rush of standing at the threshold of first love.</p>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:1rem;">
+            <span class="card-link" onclick="openReader('song_know')">View Overview &rarr;</span>
+            <a href="https://www.youtube.com/watch?v=vHS-fGU4V7g&list=OLAK5uy_kTb9f0-n7RunrNXZSK-i_qcW7NdzdX6Hw" target="_blank" rel="noopener noreferrer" class="feat-link">Listen &nearr;</a>
+          </div>
+        </article>
+
+        <article class="music-card">
+          <div>
+            <span class="feat-tag">Spoken Word &bull; Humor &amp; Decisive Action</span>
+            <h3 class="feat-title">Fifty Percent</h3>
+            <p class="feat-desc">Transforms a comedic cinematic premise into an emotional reckoning—capturing the charm of risking it all when the heart is split down the middle.</p>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:1rem;">
+            <span class="card-link" onclick="openReader('song_fifty')">View Overview &rarr;</span>
+            <a href="https://www.youtube.com/watch?v=G5eARvW3waY&list=OLAK5uy_k31WMGiMxC1kU-a4D1sLbIz0Rmoe6vvJM" target="_blank" rel="noopener noreferrer" class="feat-link">Listen &nearr;</a>
+          </div>
         </article>
       </div>
     </section>
@@ -1333,9 +1433,9 @@
         <!-- 2. Auburn University Partnership: Hunger Solutions Institute -->
         <article class="featured-card">
           <div>
-            <span class="feat-tag">Institutional Alliance &bull; Auburn University</span>
+            <span class="feat-tag">Fall 2026 &bull; Institutional Alliance &bull; Auburn University</span>
             <h3 class="feat-title">Auburn University Partnership: Basic Needs Degree Pathways</h3>
-            <p class="feat-desc">Dr. Sarah Grace, Program Administrator for Hunger Solutions and the Hunger Solutions Institute at Auburn University, has partnered with Robert Vickery II to develop collegiate degree pathways and professional certifications in basic needs, specializing in food insecurity interventions designed specifically for the urban and rural food deserts of Mobile, Alabama.</p>
+            <p class="feat-desc">Dr. Sarah Grace, Program Administrator for Hunger Solutions and the Hunger Solutions Institute at Auburn University, has partnered with Robert Vickery II in Fall 2026 to develop collegiate degree pathways and professional certifications in basic needs, specializing in food insecurity interventions designed specifically for the urban and rural food deserts of Mobile, Alabama.</p>
           </div>
           <a href="https://hsi.auburn.edu/" target="_blank" rel="noopener noreferrer" class="feat-link">
             Auburn Hunger Solutions Institute &rarr;
@@ -1357,9 +1457,9 @@
         <!-- 4. Editor Published: Change Makers (6th Edition) - Plate It Forward -->
         <article class="featured-card">
           <div>
-            <span class="feat-tag">National Journal &bull; Phi Theta Kappa Honor Society</span>
+            <span class="feat-tag">Winter 2026 &bull; National Journal &bull; Phi Theta Kappa Honor Society</span>
             <h3 class="feat-title">Editor / Published Article: "Plate It Forward" &ndash; Change Makers (6th Edition)</h3>
-            <p class="feat-desc">Featured publication and editorial contribution in Phi Theta Kappa's national <em>Change Makers</em> journal, chronicling the evidence-based "Plate It Forward" food rescue initiative, basic-needs campus distribution, and transformative service learning.</p>
+            <p class="feat-desc">Featured Winter 2026 publication and editorial contribution in Phi Theta Kappa's national <em>Change Makers</em> journal, chronicling the evidence-based "Plate It Forward" food rescue initiative, basic-needs campus distribution, and transformative service learning.</p>
           </div>
           <a href="https://issuu.com/ptkstrategicplan/docs/change_makers_6th_edition" target="_blank" rel="noopener noreferrer" class="feat-link">
             Read Journal Issue &rarr;
@@ -1369,9 +1469,9 @@
         <!-- 5. Reading is Freedom 250 Books Challenge Winner -->
         <article class="featured-card">
           <div>
-            <span class="feat-tag">Campus Honor &bull; Bishop State Community College</span>
+            <span class="feat-tag">July 2026 &bull; Celebrating 250 Years &bull; Bishop State</span>
             <h3 class="feat-title">Reading is Freedom Challenge: Week Two Prize Winner</h3>
-            <p class="feat-desc">Robert Vickery II was named Week Two Prize Winner for the institutional "Reading is Freedom: 250 Books for 250 Years" initiative led by Dr. Pamela Moore at Bishop State Community College. Submitting and reading 10 full-length books during the month, Vickery's marathon pace provided the critical momentum that led to the campus successfully reaching its institutional reading goal.</p>
+            <p class="feat-desc">Robert Vickery II was named Week Two Prize Winner in July 2026 for the institutional &ldquo;Reading is Freedom: Celebrating 250 Years&rdquo; (250 Books) initiative led by Dr. Pamela Moore at Bishop State Community College. Submitting and reading 10 full-length books during the month, Vickery's marathon pace provided the critical momentum that led to the campus successfully reaching its institutional reading goal.</p>
           </div>
           <span class="feat-link" style="color: var(--text-muted);">Campus Reading Laureate</span>
         </article>
@@ -1379,9 +1479,9 @@
         <!-- 6. Phi Theta Kappa Campus: Transforming Basic Needs -->
         <article class="featured-card">
           <div>
-            <span class="feat-tag">Community Spotlight &bull; This Is Alabama</span>
+            <span class="feat-tag">July 25, 2026 &bull; Community Spotlight &bull; This Is Alabama</span>
             <h3 class="feat-title">Phi Theta Kappa: Transforming Campus Basic Needs</h3>
-            <p class="feat-desc">Regional feature spotlighting the Alpha Epsilon Nu PTK chapter led by co-advisor Robert Vickery II at Bishop State, driving innovative multi-campus interventions to combat collegiate food insecurity with institutional dignity.</p>
+            <p class="feat-desc">Regional feature published July 25, 2026 in <em>This Is Alabama</em> spotlighting the Alpha Epsilon Nu PTK chapter led by co-advisor Robert Vickery II at Bishop State, driving innovative multi-campus interventions to combat collegiate food insecurity with institutional dignity.</p>
           </div>
           <a href="https://www.facebook.com/AMGThisIsAlabama/photos/when-the-members-of-a-phi-theta-kappa-honor-society-chapter-at-bishop-state-comm/1071566801875524/" target="_blank" rel="noopener noreferrer" class="feat-link">
             View Feature &rarr;
@@ -1391,9 +1491,9 @@
         <!-- 7. Students Hit Campus Hunger Head-On -->
         <article class="featured-card">
           <div>
-            <span class="feat-tag">Statewide Press &bull; AL.com</span>
+            <span class="feat-tag">July 25, 2026 &bull; Statewide Press &bull; AL.com Feature</span>
             <h3 class="feat-title">Students Hit Campus Hunger Head-On With Free Corner Store</h3>
-            <p class="feat-desc">Statewide news feature reporting on the innovative grocery relief model and volunteer logistics, featuring an in-depth interview with Professor Robert Vickery II detailing systemic collegiate food security solutions.</p>
+            <p class="feat-desc">Statewide <em>AL.com</em> news feature published July 25, 2026 reporting on the innovative grocery relief model and volunteer logistics, featuring an in-depth interview with Professor Robert Vickery II detailing systemic collegiate food security solutions.</p>
           </div>
           <a href="https://www.al.com/life/2026/07/students-hit-campus-hunger-head-on-with-innovative-free-corner-store.html" target="_blank" rel="noopener noreferrer" class="feat-link">
             Read AL.com Story &rarr;
@@ -1403,9 +1503,9 @@
         <!-- 8. Pantry Logistics & Student Coalition Support -->
         <article class="featured-card">
           <div>
-            <span class="feat-tag">Community Coalition &bull; Love All Pantry</span>
+            <span class="feat-tag">January 28, 2026 &bull; Community Coalition &bull; Love All Pantry</span>
             <h3 class="feat-title">Pantry Logistics &amp; Student Coalition Support</h3>
-            <p class="feat-desc">Partner dispatch highlighting logistical operations, retail grocery rescue partnerships, and collaborative distribution networks; article shouts out Robert Vickery II's partnership in data collection for the 103 Corner Store and his efforts as co-advisor of PTK and co-chair for the Food for Thought Faculty Committee.</p>
+            <p class="feat-desc">Partner dispatch published January 28, 2026 highlighting logistical operations, retail grocery rescue partnerships, and collaborative distribution networks; article shouts out Robert Vickery II's partnership in data collection for the 103 Corner Store and his efforts as co-advisor of PTK and co-chair for the Food for Thought Faculty Committee.</p>
           </div>
           <a href="https://www.facebook.com/loveallpantry/posts/did-you-know-love-all-pantry-at-central-support-the-students-of-bishop-state-com/932237245794978/" target="_blank" rel="noopener noreferrer" class="feat-link">
             View Partner Dispatch &rarr;
@@ -1415,9 +1515,9 @@
         <!-- 9. 103 Corner Store: 3,000 Food Assistance Services -->
         <article class="featured-card">
           <div>
-            <span class="feat-tag">Institutional News &bull; Bishop State</span>
+            <span class="feat-tag">November 10, 2025 &bull; Institutional News &bull; Bishop State</span>
             <h3 class="feat-title">103 Corner Store: 3,000 Food Assistance Services</h3>
-            <p class="feat-desc">Bishop State official release documenting the rapid scaling and community impact of the campus basic-needs relief and grocery distribution network; feature highlights the leadership and frontline efforts of Robert Vickery II, prominently picturing him alongside his dedicated campus relief team.</p>
+            <p class="feat-desc">Bishop State official release published November 10, 2025 documenting the rapid scaling and community impact of the campus basic-needs relief and grocery distribution network; feature highlights the leadership and frontline efforts of Robert Vickery II, prominently picturing him alongside his dedicated campus relief team.</p>
           </div>
           <a href="https://www.bishop.edu/news/103-corner-store-student-led-effort-delivers-3-000-food-assistance-services-in-three-months" target="_blank" rel="noopener noreferrer" class="feat-link">
             Read Campus Coverage &rarr;
@@ -1457,9 +1557,9 @@
         <!-- 13. Troy Cuts Ribbon on New Center for Student Success -->
         <article class="featured-card">
           <div>
-            <span class="feat-tag">Campus Dedication &bull; Troy Today</span>
+            <span class="feat-tag">November 15, 2022 &bull; Campus Dedication &bull; Troy Today</span>
             <h3 class="feat-title">TROY Cuts Ribbon on New Center for Student Success</h3>
-            <p class="feat-desc">Dedication coverage of the Center for Student Success at the Montgomery Campus; features Robert Vickery II, coordinator of student retention and student success for Troy Montgomery, in expanding student access.</p>
+            <p class="feat-desc">Dedication coverage published November 15, 2022 of the Center for Student Success at the Montgomery Campus; features Robert Vickery II, coordinator of student retention and student success for Troy Montgomery, in expanding student access.</p>
           </div>
           <a href="https://today.troy.edu/news/troy-cuts-ribbon-on-new-center-for-student-success-at-montgomery-campus/" target="_blank" rel="noopener noreferrer" class="feat-link">
             Read Troy Feature &rarr;
@@ -1478,17 +1578,7 @@
           </a>
         </article>
 
-        <!-- 15. Heart of the House / Heart and Soul Award (2016) - Ronald McDonald House RMHC -->
-        <article class="featured-card">
-          <div>
-            <span class="feat-tag">Civic Service Honor &bull; Ronald McDonald House Charities (RMHC)</span>
-            <h3 class="feat-title">Heart of the House / Heart &amp; Soul Award (2016)</h3>
-            <p class="feat-desc">Conferred by Ronald McDonald House Charities (RMHC) to recognize exceptional volunteer organizations and campus groups providing hands-on service and direct fundraising for family stays. Presented to Robert Vickery II in 2016 for his innovative student leadership advising the Student Government Association (SGA) at Central Alabama Community College and serving as co-advisor to Phi Theta Kappa's Omicron Upsilon Chapter. Vickery spearheaded the campus "Paint Your Poem" initiative—where students composed original poetry, translated their verses into canvas paintings, and auctioned the artwork alongside a live spoken word open-mic night to raise direct financial contributions supporting families lodging at the Ronald McDonald House.</p>
-          </div>
-          <span class="feat-link" style="color: var(--text-muted);">RMHC Humanitarian Leadership &bull; 2016</span>
-        </article>
-
-        <!-- 16. Invited Presentation: Graduate Pedagogy & Composition -->
+        <!-- 15. Invited Presentation: Graduate Pedagogy & Composition -->
         <article class="featured-card">
           <div>
             <span class="feat-tag">Academic Address &bull; Auburn University Montgomery</span>
@@ -1498,7 +1588,7 @@
           <span class="feat-link" style="color: var(--text-muted);">Graduate Faculty Colloquium</span>
         </article>
 
-        <!-- 17. CACC Faculty Council Chair & President's Cabinet (2014-2015) -->
+        <!-- 16. CACC Faculty Council Chair & President's Cabinet (2014-2015) -->
         <article class="featured-card">
           <div>
             <span class="feat-tag">Faculty Governance &bull; Central Alabama Community College</span>
@@ -1508,17 +1598,17 @@
           <span class="feat-link" style="color: var(--text-muted);">Faculty Governance Record</span>
         </article>
 
-        <!-- 18. Dr. Robbie Jean Walker Outstanding Adjunct Award -->
+        <!-- 17. Dr. Robbie Jean Walker Outstanding Adjunct Award -->
         <article class="featured-card">
           <div>
-            <span class="feat-tag">Faculty Honor &bull; Auburn University Montgomery</span>
-            <h3 class="feat-title">Dr. Robbie Jean Walker Outstanding Adjunct Award (2014&ndash;2015)</h3>
-            <p class="feat-desc">Conferred the prestigious Dr. Robbie Jean Walker Outstanding Adjunct Award, presented to Robert Vickery II, Graduate Teaching Assistant (GTA) and Lecturer for Auburn University Montgomery in the Department of English and Philosophy, honoring exceptional instruction and humanities mentorship.</p>
+            <span class="feat-tag">2013 &bull; Faculty Honor &bull; Auburn University Montgomery</span>
+            <h3 class="feat-title">Dr. Robbie Jean Walker Outstanding Adjunct Award (2013)</h3>
+            <p class="feat-desc">Conferred in 2013, the prestigious Dr. Robbie Jean Walker Outstanding Adjunct Award was presented to Robert Vickery II, Graduate Teaching Assistant (GTA) and Lecturer for Auburn University Montgomery in the Department of English and Philosophy, honoring exceptional instruction and humanities mentorship.</p>
           </div>
-          <span class="feat-link" style="color: var(--text-muted);">Excellence in Teaching Award</span>
+          <span class="feat-link" style="color: var(--text-muted);">Excellence in Teaching Award &bull; 2013</span>
         </article>
 
-        <!-- 19. SEAMLESS Academic Articulation Coordinator -->
+        <!-- 18. SEAMLESS Academic Articulation Coordinator -->
         <article class="featured-card">
           <div>
             <span class="feat-tag">Institutional Articulation &bull; AUM / Auburn University</span>
@@ -1528,7 +1618,7 @@
           <span class="feat-link" style="color: var(--text-muted);">Program Directorship</span>
         </article>
 
-        <!-- 20. Confucius Institute ESL Academic Partnership -->
+        <!-- 19. Confucius Institute ESL Academic Partnership -->
         <article class="featured-card">
           <div>
             <span class="feat-tag">Global Exchange &bull; Department of English &amp; Philosophy</span>
@@ -1538,7 +1628,7 @@
           <span class="feat-link" style="color: var(--text-muted);">International Program Administration</span>
         </article>
 
-        <!-- 21. Duke University Invited Presentation: MOOC & Writing Formula -->
+        <!-- 20. Duke University Invited Presentation: MOOC & Writing Formula -->
         <article class="featured-card">
           <div>
             <span class="feat-tag">National Colloquium &bull; Duke University</span>
@@ -1550,7 +1640,7 @@
           </a>
         </article>
 
-        <!-- 22. CACC Remembers Holocaust with Educational Exhibit -->
+        <!-- 21. CACC Remembers Holocaust with Educational Exhibit -->
         <article class="featured-card">
           <div>
             <span class="feat-tag">Front Page Feature &bull; The Outlook (Vol. 126, No. 78)</span>
@@ -1560,19 +1650,19 @@
           <span class="feat-link" style="color: var(--text-muted);">The Outlook &bull; April 19, 2018 &bull; Vol. 126, No. 78</span>
         </article>
 
-        <!-- 23. Shoah's Impact Master's Thesis -->
+        <!-- 22. Shoah's Impact Master's Thesis -->
         <article class="featured-card">
           <div>
-            <span class="feat-tag">Academic Archive &bull; AUM Digital Repository</span>
-            <h3 class="feat-title">The Shoah's Impact on Family Continuity and Paternal Bonds: Understanding the Phenomenology of Father-Son Relationships in Art Spiegelman's Maus and Elie Wiesel's Night</h3>
-            <p class="feat-desc">Complete archival graduate thesis authored by graduate student Robert Vickery II, examining Holocaust generational trauma, paternal continuity, and phenomenological memory across canonical survivor texts.</p>
+            <span class="feat-tag">2013 &bull; Academic Archive &bull; AUM Digital Repository</span>
+            <h3 class="feat-title">The Shoah's Impact on Family Continuity and Paternal Bonds: Understanding the Phenomenology of Father-Son Relationships in Art Spiegelman's Maus and Elie Wiesel's Night (2013)</h3>
+            <p class="feat-desc">Complete 2013 archival graduate thesis authored by graduate student Robert Vickery II, examining Holocaust generational trauma, paternal continuity, and phenomenological memory across canonical survivor texts.</p>
           </div>
           <a href="https://digitalarchives.aum.edu/sites/default/files/2025-02/Thesis_194_Vickery%20II.pdf" target="_blank" rel="noopener noreferrer" class="feat-link">
             Read Thesis Manuscript &rarr;
           </a>
         </article>
 
-        <!-- 24. Pi Kappa Phi Historical Membership Record -->
+        <!-- 23. Pi Kappa Phi Historical Membership Record -->
         <article class="featured-card">
           <div>
             <span class="feat-tag">Fraternal Archive &bull; Pi Kappa Phi Digital Museum</span>
@@ -1873,7 +1963,7 @@
           </div>
           <div class="bio-text">
             <h2>The <span>Dossier</span></h2>
-            <p><strong>Robert Vickery II</strong> is an American author, essayist, poet, lyricist, and tenured professor originally from Montgomery, Alabama. His fiction and scholarship traverse Southern Gothic realism, psychological suspense, and the darker, subversive side of classic fairy tales. Bringing sixteen years of higher education instruction in English, literature, and philosophy, his research centers on Gulf Coast Somatic Conjure Theory, Southern material culture, and Mobile Hoodoo traditions, building upon Zora Neale Hurston's ethnography. He lives along the Gulf Coast with his rescue dog, Zeus. Author portfolio and portfolio works on FanStory: <a href="https://www.fanstory.com/mypage.jsp?userid=1078834" target="_blank" rel="noopener noreferrer">Robert Vickery II on FanStory</a>. Creative archive: <a href="https://vickerian.com">vickerian.com</a>.</p>
+            <p><strong>Robert Vickery II</strong> is an American author, essayist, poet, lyricist, composer, producer, and tenured professor originally from Montgomery, Alabama. His fiction and scholarship traverse Southern Gothic realism, psychological suspense, and the darker, subversive side of classic fairy tales. Bringing sixteen years of higher education instruction in English, literature, and philosophy, his research centers on Gulf Coast Somatic Conjure Theory, Southern material culture, and Mobile Hoodoo traditions, building upon Zora Neale Hurston's ethnography. He lives along the Gulf Coast with his rescue dog, Zeus. Author portfolio and portfolio works on FanStory: <a href="https://www.fanstory.com/mypage.jsp?userid=1078834" target="_blank" rel="noopener noreferrer">Robert Vickery II on FanStory</a>. Creative archive: <a href="https://vickerian.com">vickerian.com</a>.</p>
           </div>
         </div>
       </section>
